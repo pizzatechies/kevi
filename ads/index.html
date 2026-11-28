@@ -1,0 +1,301 @@
+<!doctype html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ke Vi Ad Kit</title>
+  <meta name="description" content="Ready-to-post ads, videos, listing photos and captions for Ke Vi Collection on TikTok, Instagram, Facebook, Jiji and WhatsApp.">
+  <meta name="robots" content="noindex">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <style>
+    .kit-hero { background: var(--plum); color: #F7EBDD; padding: 48px 0 40px; }
+    .kit-hero h1 { font-size: clamp(2rem, 5vw, 3.2rem); color: #fff; }
+    .kit-hero p { color: #D9C6CF; max-width: 46em; margin-top: 10px; }
+    .kit-hero .eyebrow { color: var(--gold-light); }
+    .stats { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
+    .stat { background: rgba(255,255,255,.08); border-radius: 14px; padding: 10px 16px; box-shadow: inset 0 0 0 1px rgba(255,255,255,.12); }
+    .stat b { display: block; font-family: var(--serif); font-size: 1.6rem; color: var(--gold-light); line-height: 1.1; }
+    .stat span { font-size: .8rem; color: #D9C6CF; }
+    .kit-nav { position: sticky; top: 0; z-index: 30; background: rgba(251,246,240,.95); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+    .kit-nav .wrap { display: flex; gap: 6px; overflow-x: auto; padding-top: 10px; padding-bottom: 10px; scrollbar-width: none; }
+    .kit-nav a { flex: none; text-decoration: none; font-size: .88rem; font-weight: 500; padding: 7px 14px; border-radius: 999px; color: var(--ink-2); background: var(--paper); box-shadow: 0 0 0 1px var(--line); }
+    .kit-nav a:hover { color: var(--ink); box-shadow: 0 0 0 1px var(--ink-3); }
+    .kit-section { padding: 48px 0; border-bottom: 1px solid var(--line); }
+    .kit-section > .wrap > h2 { font-size: clamp(1.6rem, 3.5vw, 2.2rem); }
+    .kit-lead { color: var(--ink-2); margin: 8px 0 20px; max-width: 52em; }
+    .fmt-chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+    .fmt-note { font-size: .85rem; color: var(--ink-3); margin: -8px 0 18px; }
+    .ad-grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); }
+    .ad-grid.story { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); }
+    .ad-grid.landscape { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+    @media (max-width: 560px) { .ad-grid, .ad-grid.story { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; } .ad-grid.landscape { grid-template-columns: 1fr; } }
+    .ad-card { background: var(--paper); border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); display: flex; flex-direction: column; }
+    .ad-card a.thumb { display: block; background: #eee; }
+    .ad-card img, .ad-card video { width: 100%; display: block; }
+    .ad-card .meta { padding: 10px 12px 12px; display: flex; flex-direction: column; gap: 8px; flex: 1; }
+    .ad-card .meta b { font-size: .85rem; font-weight: 600; line-height: 1.3; }
+    .ad-card .meta span { font-size: .75rem; color: var(--ink-3); }
+    .ad-card .btn { font-size: .78rem; padding: .5em .8em; margin-top: auto; }
+    .copy-grid { display: grid; gap: 12px; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); }
+    @media (max-width: 560px) { .copy-grid { grid-template-columns: 1fr; } }
+    .copy-card { background: var(--paper); border-radius: 14px; box-shadow: 0 0 0 1px var(--line); padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; }
+    .copy-card h4 { margin: 0; font-size: .8rem; text-transform: uppercase; letter-spacing: .12em; color: var(--gold-ink); }
+    .copy-card pre { margin: 0; white-space: pre-wrap; word-break: break-word; font: 400 .9rem/1.55 var(--sans); color: var(--ink); flex: 1; }
+    .copy-btn { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; border: 1.5px solid var(--line); background: var(--cream); border-radius: 999px; padding: 5px 12px; font-size: .78rem; font-weight: 600; cursor: pointer; }
+    .copy-btn:hover { border-color: var(--ink-3); }
+    .copy-btn.done { background: var(--wa); color: #fff; border-color: var(--wa); }
+    .copy-group { margin-top: 34px; }
+    .copy-group h3 { font-family: var(--sans); font-size: 1.15rem; font-weight: 700; }
+    .tip { background: #FFF7E6; border-left: 4px solid var(--gold); border-radius: 10px; padding: 10px 14px; font-size: .88rem; color: var(--ink-2); margin: 10px 0 14px; }
+    .taglines { display: flex; flex-wrap: wrap; gap: 8px; }
+    .taglines button { border: 1.5px solid var(--line); background: var(--paper); border-radius: 999px; padding: 7px 14px; font-size: .88rem; cursor: pointer; }
+    .taglines button:hover { border-color: var(--gold); }
+    .taglines button.done { background: var(--wa); color: #fff; border-color: var(--wa); }
+    .plan { width: 100%; border-collapse: collapse; background: var(--paper); border-radius: 14px; overflow: hidden; box-shadow: 0 0 0 1px var(--line); font-size: .9rem; }
+    .plan th, .plan td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line); vertical-align: top; }
+    .plan th { background: var(--cream-2); font-weight: 600; white-space: nowrap; width: 110px; }
+    .plan tr:last-child th, .plan tr:last-child td { border-bottom: 0; }
+    .setup { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
+    .setup .copy-card ul { margin: 0; padding-left: 18px; font-size: .9rem; color: var(--ink-2); display: grid; gap: 4px; }
+    .back-link { color: var(--gold-light); font-weight: 600; text-decoration: none; display: inline-flex; gap: 6px; align-items: center; margin-bottom: 14px; }
+  </style>
+</head>
+<body>
+  <header class="kit-hero">
+    <div class="wrap">
+      <a class="back-link" href="../">← Back to the shop</a>
+      <p class="eyebrow">Marketing kit</p>
+      <h1>Ke Vi Collection — Ad Kit</h1>
+      <p>Everything you need to advertise on TikTok, Instagram, Facebook, Facebook Marketplace, Jiji and WhatsApp. Tap any image or video to open it full size, download it, and copy the matching caption below. Every ad sends people to WhatsApp 0728 170 694.</p>
+      <div class="stats" id="stats"></div>
+    </div>
+  </header>
+
+  <nav class="kit-nav" aria-label="Ad kit sections">
+    <div class="wrap">
+      <a href="#images">Image ads</a>
+      <a href="#videos">Video ads</a>
+      <a href="#listings">Listing photos</a>
+      <a href="#copy">Captions &amp; copy</a>
+      <a href="#product-listings">Jiji &amp; Marketplace texts</a>
+      <a href="#plan">4-week plan</a>
+      <a href="#setup">Account setup</a>
+    </div>
+  </nav>
+
+  <main>
+    <section class="kit-section" id="images">
+      <div class="wrap">
+        <h2>Image ads</h2>
+        <p class="kit-lead">Each design comes in three sizes. Pick the size for where you're posting.</p>
+        <div class="fmt-chips" id="fmt-chips"></div>
+        <p class="fmt-note" id="fmt-note"></p>
+        <div class="ad-grid" id="image-grid"></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="videos">
+      <div class="wrap">
+        <h2>Video ads</h2>
+        <p class="kit-lead">Vertical 1080×1920 videos for TikTok, Instagram Reels, Facebook Reels, YouTube Shorts and WhatsApp Status. They are silent on purpose — add a trending sound inside TikTok or Instagram when you post.</p>
+        <div class="ad-grid story" id="video-grid"></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="listings">
+      <div class="wrap">
+        <h2>Listing photos</h2>
+        <p class="kit-lead">Clean 1080×1080 product photos for Jiji.co.ke and Facebook Marketplace listings (no phone numbers on the photo — marketplaces often reject those). Swap in real photos of your pieces as soon as you have them; real photos sell best.</p>
+        <div class="ad-grid" id="listing-grid"></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="copy">
+      <div class="wrap">
+        <h2>Captions &amp; ad copy</h2>
+        <p class="kit-lead">Tap <b>Copy</b> and paste into the app.</p>
+        <div class="copy-group">
+          <h3>Taglines &amp; slogans</h3>
+          <div class="taglines" id="taglines"></div>
+        </div>
+        <div class="copy-group">
+          <h3>Hashtag sets</h3>
+          <div class="copy-grid" id="hashtags"></div>
+        </div>
+        <div id="copy-sections"></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="product-listings">
+      <div class="wrap">
+        <h2>Ready-made Jiji &amp; Marketplace listings</h2>
+        <p class="kit-lead">One title and description per product, generated from the shop catalogue. New products you add to <code>assets/js/products.js</code> appear here automatically.</p>
+        <div class="copy-grid" id="product-copy"></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="plan">
+      <div class="wrap">
+        <h2>4-week posting plan</h2>
+        <p class="kit-lead">A simple day-by-day plan through the festive season. Names like <i>05-full-look-700</i> refer to the image ads above.</p>
+        <div style="overflow-x:auto"><table class="plan" id="plan-table"></table></div>
+      </div>
+    </section>
+
+    <section class="kit-section" id="setup">
+      <div class="wrap">
+        <h2>Account setup checklist</h2>
+        <p class="kit-lead">Use the same name everywhere — <b>Ke Vi Collection</b> (handle <b>@kevicollection</b> if it's free) — so customers can find you.</p>
+        <div class="setup">
+          <div class="copy-card"><h4>WhatsApp Business</h4><ul>
+            <li>Install WhatsApp Business on 0728 170 694.</li>
+            <li>Business name: Ke Vi Collection · Category: Shopping &amp; Retail.</li>
+            <li>Add a Catalogue with every product (name, price, code).</li>
+            <li>Turn on a Greeting message and Quick replies (e.g. /price, /delivery, /mpesa).</li>
+            <li>Use labels: New order, Paid, Sent.</li>
+          </ul></div>
+          <div class="copy-card"><h4>TikTok</h4><ul>
+            <li>Create the account and switch to a Business account.</li>
+            <li>Bio: “Jewellery from KSh 200 ✨ Order on WhatsApp 0728 170 694”.</li>
+            <li>Add the website link to your bio when TikTok allows it.</li>
+            <li>Post daily; reply to comments with videos.</li>
+          </ul></div>
+          <div class="copy-card"><h4>Instagram</h4><ul>
+            <li>Switch to a Professional (Business) account.</li>
+            <li>Add the WhatsApp button and the website link in bio.</li>
+            <li>Make Highlights: Earrings, Necklaces, Bracelets, Sets, How to order.</li>
+            <li>Link Instagram to your Facebook Page for paid ads.</li>
+          </ul></div>
+          <div class="copy-card"><h4>Facebook &amp; Marketplace</h4><ul>
+            <li>Create a Facebook Page “Ke Vi Collection” and connect WhatsApp.</li>
+            <li>List each product on Marketplace with the listing photos.</li>
+            <li>Join local buy-and-sell and campus groups and follow their rules.</li>
+            <li>Run Click-to-WhatsApp ads from Meta Ads Manager.</li>
+          </ul></div>
+          <div class="copy-card"><h4>Jiji.co.ke</h4><ul>
+            <li>Register a seller account and verify your phone number.</li>
+            <li>Post under Fashion → Jewelry, condition “Brand New”.</li>
+            <li>One ad per product using the ready-made texts above.</li>
+            <li>Reply fast — quick replies rank better. Renew ads weekly.</li>
+          </ul></div>
+          <div class="copy-card"><h4>Website</h4><ul>
+            <li>Share the shop link everywhere: <b>pizzatechies.github.io/kevi</b></li>
+            <li>Link straight to a product: add <code>#product=KV-E01</code> to the link.</li>
+            <li>Link to a category: add <code>#shop=earrings</code>.</li>
+          </ul></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer" style="padding:28px 0">
+    <div class="wrap"><p>© <span data-year>2026</span> Ke Vi Collection · Ad kit</p></div>
+  </footer>
+
+  <script src="../assets/js/config.js"></script>
+  <script src="../assets/js/products.js"></script>
+  <script src="manifest-images.js"></script>
+  <script src="manifest-videos.js"></script>
+  <script src="ad-copy.js"></script>
+  <script>
+  (function () {
+    const $ = (s) => document.querySelector(s);
+    const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+    const IM = window.KEVI_AD_IMAGES || { images: [], listings: [] };
+    const VIDS = window.KEVI_AD_VIDEOS || [];
+    const COPY = window.KEVI_AD_COPY || { sections: [], taglines: [], hashtags: [], calendar: [] };
+    const PRODUCTS = window.KEVI_PRODUCTS || [];
+    const CATS = new Map((window.KEVI_CATEGORIES || []).map((c) => [c.id, c]));
+    const WA = (window.KEVI_CONFIG || {}).whatsappDisplay || "0728 170 694";
+
+    async function copyText(text, btn, label = "Copy") {
+      try { await navigator.clipboard.writeText(text); }
+      catch (e) {
+        const ta = document.createElement("textarea"); ta.value = text; document.body.appendChild(ta); ta.select();
+        try { document.execCommand("copy"); } catch (err) { /* ignore */ }
+        ta.remove();
+      }
+      btn.classList.add("done"); const old = btn.textContent; btn.textContent = "Copied ✓";
+      setTimeout(() => { btn.classList.remove("done"); btn.textContent = old === "Copied ✓" ? label : old; }, 1400);
+    }
+    const copyCard = (title, text) => `<div class="copy-card"><h4>${esc(title)}</h4><pre>${esc(text)}</pre><button class="copy-btn" type="button" data-copy="${esc(text)}">Copy</button></div>`;
+
+    // stats
+    const copyCount = COPY.sections.reduce((n, s) => n + s.items.length, 0) + COPY.taglines.length + COPY.hashtags.length + PRODUCTS.length * 2;
+    $("#stats").innerHTML = [
+      [IM.images.length, "image ads"], [VIDS.length, "video ads"], [IM.listings.length, "listing photos"], [copyCount, "captions & texts"], [COPY.calendar.length, "days planned"],
+    ].map(([n, l]) => `<div class="stat"><b>${n}</b><span>${l}</span></div>`).join("");
+
+    // image ads
+    const FORMATS = {
+      square: { label: "Square 1080×1080", note: "Instagram & Facebook feed, WhatsApp Status, Jiji, Marketplace, Facebook groups." },
+      story: { label: "Story 1080×1920", note: "TikTok photo posts, Instagram & Facebook Stories/Reels covers, WhatsApp Status." },
+      landscape: { label: "Landscape 1200×628", note: "Facebook feed & link posts, website previews, X/Twitter." },
+    };
+    let fmt = "square";
+    function renderImages() {
+      $("#fmt-chips").innerHTML = Object.entries(FORMATS).map(([id, f]) =>
+        `<button class="chip" type="button" data-fmt="${id}" aria-selected="${id === fmt}">${f.label}<small>${IM.images.filter((i) => i.format === id).length}</small></button>`).join("");
+      $("#fmt-note").textContent = "Best for: " + FORMATS[fmt].note;
+      const grid = $("#image-grid");
+      grid.className = "ad-grid " + fmt;
+      grid.innerHTML = IM.images.filter((i) => i.format === fmt).map((i) => `
+        <div class="ad-card">
+          <a class="thumb" href="${esc(i.path)}" target="_blank" rel="noopener"><img src="${esc(i.path)}" alt="${esc(i.name)}" loading="lazy" width="${i.width}" height="${i.height}"></a>
+          <div class="meta"><b>${esc(i.name)}</b><span>${esc(i.concept)}.jpg · ${i.width}×${i.height}</span>
+            <a class="btn btn-soft" href="${esc(i.path)}" download>Download</a></div>
+        </div>`).join("");
+    }
+    renderImages();
+    $("#fmt-chips").addEventListener("click", (e) => { const b = e.target.closest("[data-fmt]"); if (b) { fmt = b.dataset.fmt; renderImages(); } });
+
+    // videos
+    $("#video-grid").innerHTML = VIDS.length ? VIDS.map((v) => `
+      <div class="ad-card">
+        <video src="${esc(v.path)}" poster="${esc(v.poster)}" controls preload="none" playsinline width="1080" height="1920"></video>
+        <div class="meta"><b>${esc(v.name)}</b><span>${esc(v.id)}.mp4 · ${v.seconds ? v.seconds + "s · " : ""}1080×1920</span>
+          <a class="btn btn-soft" href="${esc(v.path)}" download>Download</a></div>
+      </div>`).join("") : "<p>No videos yet — run <code>node tools/render-videos.cjs</code>.</p>";
+
+    // listing photos
+    const byId = new Map(PRODUCTS.map((p) => [p.id, p]));
+    $("#listing-grid").innerHTML = IM.listings.map((l) => {
+      const p = byId.get(l.id) || {};
+      return `<div class="ad-card">
+        <a class="thumb" href="${esc(l.path)}" target="_blank" rel="noopener"><img src="${esc(l.path)}" alt="${esc(l.name)}" loading="lazy" width="1080" height="1080"></a>
+        <div class="meta"><b>${esc(l.name)}</b><span>${esc(l.id)}${p.price ? ` · KSh ${p.price}` : ""}</span>
+          <a class="btn btn-soft" href="${esc(l.path)}" download>Download</a></div></div>`;
+    }).join("");
+
+    // copy
+    $("#taglines").innerHTML = COPY.taglines.map((t) => `<button type="button" data-copy="${esc(t)}">${esc(t)}</button>`).join("");
+    $("#hashtags").innerHTML = COPY.hashtags.map((h) => copyCard(h.title, h.text)).join("");
+    $("#copy-sections").innerHTML = COPY.sections.map((s) => `
+      <div class="copy-group" id="copy-${esc(s.id)}">
+        <h3>${esc(s.title)}</h3>
+        ${s.tip ? `<p class="tip">${esc(s.tip)}</p>` : ""}
+        <div class="copy-grid">${s.items.map((i) => copyCard(i.title, i.text)).join("")}</div>
+      </div>`).join("");
+
+    // per-product listings
+    const finish = (p) => /silver/i.test(p.name + " " + p.description) ? "silver-tone" : /bead|rainbow/i.test(p.name) ? "colourful beads with gold-tone charm" : "gold-tone";
+    $("#product-copy").innerHTML = PRODUCTS.map((p) => {
+      const cat = CATS.get(p.category) || { name: p.category };
+      const title = `${p.name} – KSh ${p.price} | Ke Vi Collection`;
+      const body = `${p.name} — brand new, from Ke Vi Collection.\n\n${p.description}\n\n• Price: KSh ${p.price}\n• Category: ${cat.name}\n• Finish: ${finish(p)}\n• Product code: ${p.id}\n\nDelivery across Kenya (fee depends on your location). Payment via M-Pesa.\nMore earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp ${WA}.`;
+      return copyCard(`${p.id} · Title`, title) + copyCard(`${p.id} · Description`, body);
+    }).join("");
+
+    // plan
+    $("#plan-table").innerHTML = `<thead><tr><th>Day</th><th>What to post</th></tr></thead><tbody>${COPY.calendar.map((d) => `<tr><th>${esc(d.date)}</th><td>${esc(d.plan)}</td></tr>`).join("")}</tbody>`;
+
+    document.addEventListener("click", (e) => { const b = e.target.closest("[data-copy]"); if (b) copyText(b.dataset.copy, b, b.tagName === "BUTTON" && b.classList.contains("copy-btn") ? "Copy" : b.textContent); });
+    document.querySelectorAll("[data-year]").forEach((el) => (el.textContent = new Date().getFullYear()));
+  })();
+  </script>
+</body>
+</html>
