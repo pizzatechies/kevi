@@ -14,7 +14,8 @@
      name        Product name.
      category    Must match an `id` in KEVI_CATEGORIES below.
      price       Price in shillings (numbers only, no commas).
-     image       Path to the photo.
+     image       Path to the main (square) photo.
+     gallery     Optional extra photos, e.g. ["assets/img/products/full/x.jpg"].
      description One or two sentences.
      badge       Optional label on the photo, e.g. "Bestseller", "New".
      inStock     true / false. Sold-out items stay visible with a
@@ -36,59 +37,43 @@ window.KEVI_CATEGORIES = [
 window.KEVI_PRODUCTS = [
   /* ----------------------------- EARRINGS ----------------------------- */
   {
-    id: "KV-E01",
-    name: "Golden Hoop Earrings",
+    id: "KV-E05",
+    name: "Princess-Cut Crystal Huggie Earrings",
     category: "earrings",
     price: 300,
-    image: "assets/img/products/kv-e01.svg",
-    description: "Bold, everyday hoops with a polished gold-tone finish. Dress them up or down — they go with everything.",
+    image: "assets/img/products/kv-e05.jpg",
+    gallery: ["assets/img/products/full/earrings-card.jpg"],
+    description: "Wide gold-tone huggie hoops lined with square princess-cut crystals. Big sparkle, easy to wear.",
     badge: "Bestseller",
     inStock: true,
-    added: "2026-11-20",
-  },
-  {
-    id: "KV-E02",
-    name: "Pearl Drop Earrings",
-    category: "earrings",
-    price: 250,
-    image: "assets/img/products/kv-e02.svg",
-    description: "Soft faux-pearl drops on a gold-tone stud. Classy for church, the office or a dinner date.",
-    inStock: true,
-    added: "2026-11-20",
-  },
-  {
-    id: "KV-E03",
-    name: "Golden Heart Dangle Earrings",
-    category: "earrings",
-    price: 280,
-    image: "assets/img/products/kv-e03.svg",
-    description: "Sweet heart charms on a light hook — cute, playful and perfect as a gift.",
-    inStock: true,
-    added: "2026-11-22",
+    added: "2026-11-28",
   },
   {
     id: "KV-E04",
-    name: "Silver Crystal Teardrop Earrings",
+    name: "Red Heart Crystal Huggie Earrings",
     category: "earrings",
     price: 250,
-    image: "assets/img/products/kv-e04.svg",
-    description: "Sparkly crystal-look teardrops in a silver-tone frame. Catches the light beautifully.",
-    inStock: true,
-    added: "2026-11-24",
-  },
-  {
-    id: "KV-E05",
-    name: "Pink Butterfly Stud Earrings",
-    category: "earrings",
-    price: 250,
-    image: "assets/img/products/kv-e05.svg",
-    description: "Pretty pink butterfly studs with gold-tone edges. Pairs with our Butterfly Necklace.",
+    image: "assets/img/products/kv-e04.jpg",
+    gallery: ["assets/img/products/full/earrings-card.jpg"],
+    description: "Red heart-shaped crystals on sparkly gold-tone huggie hoops. Sweet, bold and perfect as a gift.",
     badge: "New",
     inStock: true,
-    added: "2026-11-26",
+    added: "2026-11-28",
+  },
+  {
+    id: "KV-E03",
+    name: "Red & Purple Crystal Huggie Earrings",
+    category: "earrings",
+    price: 250,
+    image: "assets/img/products/kv-e03.jpg",
+    gallery: ["assets/img/products/full/earrings-card.jpg"],
+    description: "Gold-tone huggies set with a red crystal and a purple crystal, finished with tiny clear stones.",
+    inStock: true,
+    added: "2026-11-28",
   },
 
   /* ----------------------------- NECKLACES ---------------------------- */
+  /* Illustrations — replace each with a real photo when available.       */
   {
     id: "KV-N01",
     name: "Dainty Heart Pendant Necklace",
@@ -116,7 +101,7 @@ window.KEVI_PRODUCTS = [
     category: "necklaces",
     price: 250,
     image: "assets/img/products/kv-n03.svg",
-    description: "A single faux-pearl drop on a delicate chain. Matches our Pearl Drop Earrings.",
+    description: "A single faux-pearl drop on a delicate chain.",
     inStock: true,
     added: "2026-11-24",
   },
@@ -126,8 +111,7 @@ window.KEVI_PRODUCTS = [
     category: "necklaces",
     price: 250,
     image: "assets/img/products/kv-n04.svg",
-    description: "A pink butterfly pendant on a gold-tone chain. Pairs with our Butterfly Studs.",
-    badge: "New",
+    description: "A pink butterfly pendant on a gold-tone chain.",
     inStock: true,
     added: "2026-11-26",
   },
@@ -135,54 +119,59 @@ window.KEVI_PRODUCTS = [
   /* ----------------------------- BRACELETS ---------------------------- */
   {
     id: "KV-B01",
-    name: "Gold Chain Bracelet",
+    name: "Black & Gold Clover Bracelet",
     category: "bracelets",
     price: 200,
-    image: "assets/img/products/kv-b01.svg",
-    description: "A classic link chain bracelet with a lobster clasp. Wear one or stack a few.",
+    image: "assets/img/products/kv-b01.jpg",
+    gallery: ["assets/img/products/full/bracelet-black-gold.jpg", "assets/img/products/full/bracelets-group.jpg"],
+    description: "Five four-leaf clover charms with a black-and-gold striped finish on a gold-tone stainless steel chain, with an adjustable extender.",
     badge: "Bestseller",
     inStock: true,
-    added: "2026-11-20",
+    added: "2026-11-28",
   },
   {
     id: "KV-B02",
-    name: "Rainbow Beaded Charm Bracelet",
+    name: "Red Clover Bracelet",
     category: "bracelets",
     price: 200,
-    image: "assets/img/products/kv-b02.svg",
-    description: "Colourful beads with a little gold-tone heart charm. Bright, fun and stretchy.",
+    image: "assets/img/products/kv-b02.jpg",
+    gallery: ["assets/img/products/full/bracelet-red.jpg"],
+    description: "Bold red four-leaf clovers with beaded gold-tone edges on a stainless steel chain.",
+    badge: "New",
     inStock: true,
-    added: "2026-11-22",
-  },
-  {
-    id: "KV-B03",
-    name: "Twisted Silver Bangle",
-    category: "bracelets",
-    price: 200,
-    image: "assets/img/products/kv-b03.svg",
-    description: "A sleek twisted bangle with a silver-tone shine. Looks great stacked with chains.",
-    inStock: true,
-    added: "2026-11-24",
+    added: "2026-11-28",
   },
   {
     id: "KV-B04",
-    name: "Pearl Bead Bracelet",
+    name: "White Pearl Clover Bracelet",
     category: "bracelets",
     price: 200,
-    image: "assets/img/products/kv-b04.svg",
-    description: "Soft faux pearls with a gold-tone clasp. Completes the pearl set.",
+    image: "assets/img/products/kv-b04.jpg",
+    gallery: ["assets/img/products/full/bracelets-group.jpg"],
+    description: "Silver-tone four-leaf clovers with a soft white pearl-look finish, on a stainless steel chain with extender.",
     inStock: true,
-    added: "2026-11-24",
+    added: "2026-11-28",
+  },
+  {
+    id: "KV-B05",
+    name: "Silver Sunburst Clover Bracelet",
+    category: "bracelets",
+    price: 200,
+    image: "assets/img/products/kv-b05.jpg",
+    gallery: ["assets/img/products/full/bracelet-silver-sunburst.jpg", "assets/img/products/full/bracelets-group.jpg"],
+    description: "Textured silver-tone clovers with a sunburst pattern and a centre bead, on a stainless steel chain with extender.",
+    inStock: true,
+    added: "2026-11-28",
   },
 ];
 
 /* --------------------------------------------------------------------------
    SETS ("Shop the look")
-   Groups of products shown together. The set price is simply the total of
+   Groups of 2 or more products shown together. The set price is simply the total of
    the items. Add or remove sets freely — use product ids from above.
    -------------------------------------------------------------------------- */
 window.KEVI_SETS = [
-  { id: "pearl-set",     name: "Pearl Perfection Set", items: ["KV-E02", "KV-N03", "KV-B04"] },
-  { id: "butterfly-set", name: "Butterfly Babe Set",   items: ["KV-E05", "KV-N04", "KV-B01"] },
-  { id: "heart-set",     name: "Sweetheart Set",       items: ["KV-E03", "KV-N01", "KV-B02"] },
+  { id: "red-set",       name: "Red Romance Set",  items: ["KV-E04", "KV-N01", "KV-B02"] },
+  { id: "black-gold-set", name: "Black & Gold Set", items: ["KV-E05", "KV-N02", "KV-B01"] },
+  { id: "clover-duo",    name: "Gold & Silver Clover Duo", items: ["KV-B01", "KV-B05"] },
 ];

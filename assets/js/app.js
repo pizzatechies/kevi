@@ -179,10 +179,10 @@
       const available = s.products.every((p) => p.inStock);
       const lines = s.products.map((p) => ({ id: p.id, qty: 1 }));
       return `<article class="set-card">
-        <div class="set-images">${s.products.map((p) => `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" width="200" height="200">`).join("")}</div>
+        <div class="set-images" style="--n:${s.products.length}">${s.products.map((p) => `<img src="${esc(p.image)}" alt="${esc(p.name)}" loading="lazy" width="200" height="200">`).join("")}</div>
         <h3>${esc(s.name)}</h3>
         <ul class="set-items">${s.products.map((p) => `<li><span>${esc(p.name)}</span><span>${money(p.price)}</span></li>`).join("")}</ul>
-        <div class="set-total"><span>Full look</span><b>${money(total)}</b></div>
+        <div class="set-total"><span>${s.products.length > 2 ? "Full look" : "Together"}</span><b>${money(total)}</b></div>
         <div class="set-actions">
           <button class="btn btn-outline" type="button" data-add-set="${esc(s.id)}" ${available ? "" : "disabled"}>${icon("bag")} Add set</button>
           <a class="btn btn-wa" href="${waLink(msgLines(lines, { set: s.name }))}" target="_blank" rel="noopener">${icon("whatsapp")} Order set</a>
@@ -230,9 +230,13 @@
     const d = $("#product-dialog");
     const body = $("#product-dialog-body");
     const c = catById.get(p.category) || {};
+    const views = [p.image, ...(p.gallery || [])];
     body.innerHTML = `
       <button class="icon-btn modal-close" type="button" data-close aria-label="Close">${icon("close")}</button>
-      <div class="pd-media"><img src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600"></div>
+      <div class="pd-media">
+        <img class="pd-main" src="${esc(p.image)}" alt="${esc(p.name)}" width="600" height="600">
+        ${views.length > 1 ? `<div class="pd-thumbs">${views.map((v, i) => `<button type="button" data-view-img="${esc(v)}" aria-label="Photo ${i + 1} of ${views.length}" aria-pressed="${i === 0}"><img src="${esc(v)}" alt="" loading="lazy"></button>`).join("")}</div>` : ""}
+      </div>
       <div class="pd-body">
         <p class="eyebrow">${esc(c.name || p.category)}${c.swahili ? ` · ${esc(c.swahili)}` : ""}</p>
         <h2 id="pd-title">${esc(p.name)}</h2>
@@ -260,6 +264,11 @@
         qty = Math.max(1, Math.min(99, qty + Number(q.dataset.q)));
         out.textContent = qty;
         wa.href = waLink(msgSingle(p, qty));
+      }
+      const thumb = e.target.closest("[data-view-img]");
+      if (thumb) {
+        $(".pd-main", body).src = thumb.dataset.viewImg;
+        $$("[data-view-img]", body).forEach((b) => b.setAttribute("aria-pressed", String(b === thumb)));
       }
       if (e.target.closest("[data-pd-add]")) { addToBag(p.id, qty); closeDialog(d); }
       if (e.target.closest("[data-close]")) closeDialog(d);

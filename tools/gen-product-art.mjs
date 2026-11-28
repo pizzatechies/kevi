@@ -254,6 +254,7 @@ const art = {
 };
 
 for (const [name, [cat, body]] of Object.entries(art)) {
+  if (cat !== "necklaces") continue; // earrings & bracelets now use real photos (tools/make-product-photos.py)
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">${defs(BG[cat])}
 <rect width="600" height="600" fill="url(#bg)"/>${sparkles()}${body}
 </svg>\n`;

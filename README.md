@@ -4,7 +4,7 @@ Affordable jewellery shop for Kenya — earrings (KSh 250–300), necklaces (KSh
 Customers browse the site, add pieces to their bag, and the order opens in **WhatsApp 0728 170 694** with the items, codes and total already typed out.
 
 - **Shop:** `index.html` → https://kevicollection.dpdns.org/
-- **Ad kit:** `ads/index.html` → https://kevicollection.dpdns.org/ads/ — 60 image ads, 5 videos, 13 listing photos, 150+ captions and a 4-week posting plan
+- **Ad kit:** `ads/index.html` → https://kevicollection.dpdns.org/ads/ — 66 image ads, 5 videos, a listing photo per product, 150+ captions and a 4-week posting plan
 
 ---
 
@@ -70,11 +70,13 @@ You can edit it right on GitHub: open the file → pencil icon ✏️ → change
 
 **Sets** ("Shop the look"): edit `KEVI_SETS` at the bottom of the file — list three product ids; the set price is the total of the items.
 
-The product pictures that come with the site are illustrations. Replace them with real photos of your pieces as you take them — real photos sell much better.
+Earrings and bracelets use real photos of your stock. The necklaces are still illustrations — replace them with real photos as soon as you have them.
+
+**Photo tips:** one product per photo, out of the plastic bag, in daylight, on a plain background. Square photos look best. A product can also show extra views: add `gallery: ["assets/img/products/full/your-photo.jpg"]`.
 
 ## 4. Share links that open a product or category
 
-- Product: `https://kevicollection.dpdns.org/#product=KV-E01`
+- Product: `https://kevicollection.dpdns.org/#product=KV-B01`
 - Category: `https://kevicollection.dpdns.org/#shop=bracelets`
 
 Customers can also tap **Share this piece** on any product.
@@ -85,10 +87,10 @@ Open the **Ad Kit** (`ads/index.html`) to preview, download and copy everything:
 
 | Folder | What | Use on |
 |---|---|---|
-| `ads/images/square/` | 20 ads, 1080×1080 | Instagram/Facebook feed, WhatsApp Status, groups |
-| `ads/images/story/` | 20 ads, 1080×1920 | TikTok photo posts, Stories, Reels covers, WhatsApp Status |
-| `ads/images/landscape/` | 20 ads, 1200×628 | Facebook feed & link ads |
-| `ads/images/listings/` | 13 product photos | Jiji.co.ke, Facebook Marketplace |
+| `ads/images/square/` | 22 ads, 1080×1080 | Instagram/Facebook feed, WhatsApp Status, groups |
+| `ads/images/story/` | 22 ads, 1080×1920 | TikTok photo posts, Stories, Reels covers, WhatsApp Status |
+| `ads/images/landscape/` | 22 ads, 1200×628 | Facebook feed & link ads |
+| `ads/images/listings/` | 1 photo per product | Jiji.co.ke, Facebook Marketplace |
 | `ads/videos/` | 5 vertical videos (MP4) | TikTok, Reels, Shorts, WhatsApp Status |
 | `ads/AD-COPY.md` | All captions, paid-ad texts, listing texts, posting plan | Copy & paste |
 
@@ -99,7 +101,8 @@ Videos are silent so you can add a trending sound inside TikTok/Instagram.
 After changing products or prices you can re-create the ads. Needs Node.js 18+, Playwright with Chromium, and ffmpeg.
 
 ```bash
-node tools/gen-product-art.mjs     # placeholder product illustrations
+python3 tools/make-product-photos.py  # crop originals in tools/photos/ into product images
+node tools/gen-product-art.mjs     # necklace placeholder illustrations
 node tools/render-ads.cjs          # image ads + listing photos  -> ads/images/
 node tools/render-videos.cjs       # video ads                    -> ads/videos/
 node tools/build-ad-copy.cjs       # ads/AD-COPY.md
@@ -120,4 +123,5 @@ assets/css/style.css    design
 assets/img/             logo, icons, product images
 ads/                    ad kit page, images, videos, copy
 tools/                  scripts that generate the ads
+tools/photos/           original product photos
 ```
