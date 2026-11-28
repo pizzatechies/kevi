@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 600" width="600" height="600">
+<defs>
+  <radialGradient id="bg" cx=".5" cy=".42" r=".78">
+    <stop offset="0" stop-color="#FBFBF7"/><stop offset="1" stop-color="#D9E4D6"/>
+  </radialGradient>
+  <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFF0B5"/><stop offset=".28" stop-color="#E5B955"/>
+    <stop offset=".52" stop-color="#A97726"/><stop offset=".78" stop-color="#F3D27A"/>
+    <stop offset="1" stop-color="#94641B"/>
+  </linearGradient>
+  <linearGradient id="goldU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="600">
+    <stop offset="0" stop-color="#F7DD8E"/><stop offset=".35" stop-color="#C9973F"/>
+    <stop offset=".6" stop-color="#F2D27C"/><stop offset="1" stop-color="#A57324"/>
+  </linearGradient>
+  <linearGradient id="silver" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".3" stop-color="#D3D7DC"/>
+    <stop offset=".55" stop-color="#868D96"/><stop offset=".8" stop-color="#F1F3F5"/>
+    <stop offset="1" stop-color="#9097A0"/>
+  </linearGradient>
+  <linearGradient id="silverU" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="600" y2="600">
+    <stop offset="0" stop-color="#F4F6F8"/><stop offset=".4" stop-color="#9DA3AB"/>
+    <stop offset=".65" stop-color="#E9ECEF"/><stop offset="1" stop-color="#8A9199"/>
+  </linearGradient>
+  <radialGradient id="pearl" cx=".36" cy=".3" r=".8">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".45" stop-color="#F7F1E7"/>
+    <stop offset=".82" stop-color="#DCCDB8"/><stop offset="1" stop-color="#BFAE95"/>
+  </radialGradient>
+  <linearGradient id="crystal" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FFFFFF"/><stop offset=".35" stop-color="#DCEBF8"/>
+    <stop offset=".65" stop-color="#A7C3DF"/><stop offset="1" stop-color="#EEF6FF"/>
+  </linearGradient>
+  <linearGradient id="enamel" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#FAD0DA"/><stop offset=".6" stop-color="#EE95AB"/>
+    <stop offset="1" stop-color="#D86F8B"/>
+  </linearGradient>
+  <radialGradient id="shine" cx=".32" cy=".28" r=".6">
+    <stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset=".5" stop-color="#fff" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="shadow" x="-30%" y="-30%" width="160%" height="160%">
+    <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#5A3B2A" flood-opacity=".28"/>
+  </filter>
+  <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+    <feGaussianBlur stdDeviation="14"/>
+  </filter>
+</defs>
+<rect width="600" height="600" fill="url(#bg)"/><path transform="translate(92 104)" fill="#E2B654" opacity="0.7" d="M0,-16 C2.56,-2.56 2.56,-2.56 16,0 C2.56,2.56 2.56,2.56 0,16 C-2.56,2.56 -2.56,2.56 -16,0 C-2.56,-2.56 -2.56,-2.56 0,-16Z"/><path transform="translate(512 92)" fill="#E2B654" opacity="0.55" d="M0,-11 C1.76,-1.76 1.76,-1.76 11,0 C1.76,1.76 1.76,1.76 0,11 C-1.76,1.76 -1.76,1.76 -11,0 C-1.76,-1.76 -1.76,-1.76 0,-11Z"/><path transform="translate(530 488)" fill="#E2B654" opacity="0.6" d="M0,-14 C2.24,-2.24 2.24,-2.24 14,0 C2.24,2.24 2.24,2.24 0,14 C-2.24,2.24 -2.24,2.24 -14,0 C-2.24,-2.24 -2.24,-2.24 0,-14Z"/><path transform="translate(70 470)" fill="#E2B654" opacity="0.5" d="M0,-9 C1.44,-1.44 1.44,-1.44 9,0 C1.44,1.44 1.44,1.44 0,9 C-1.44,1.44 -1.44,1.44 -9,0 C-1.44,-1.44 -1.44,-1.44 0,-9Z"/>
+    <ellipse cx="300" cy="480" rx="220" ry="26" fill="#6B4A36" opacity=".16" filter="url(#soft)"/>
+    <g filter="url(#shadow)">
+      <ellipse cx="300" cy="300" rx="182" ry="120" transform="rotate(-8 300 300)" fill="none" stroke="#C9B79C" stroke-width="3"/>
+      <circle cx="283.3" cy="181.2" r="18.5" fill="url(#pearl)"/><circle cx="330.5" cy="178.7" r="18.6" fill="url(#pearl)"/><circle cx="237.2" cy="191.8" r="18.6" fill="url(#pearl)"/><circle cx="375.7" cy="184.4" r="18.8" fill="url(#pearl)"/><circle cx="195.4" cy="209.8" r="18.8" fill="url(#pearl)"/><circle cx="415.6" cy="198.1" r="19.2" fill="url(#pearl)"/><circle cx="160.7" cy="233.9" r="19.2" fill="url(#pearl)"/><circle cx="447.7" cy="218.6" r="19.8" fill="url(#pearl)"/><circle cx="135.6" cy="262.5" r="19.8" fill="url(#pearl)"/><circle cx="469.8" cy="244.8" r="20.4" fill="url(#pearl)"/><circle cx="121.6" cy="293.7" r="20.4" fill="url(#pearl)"/><circle cx="480.2" cy="274.7" r="21.0" fill="url(#pearl)"/><circle cx="119.8" cy="325.3" r="21.0" fill="url(#pearl)"/><circle cx="478.4" cy="306.3" r="21.6" fill="url(#pearl)"/><circle cx="130.2" cy="355.2" r="21.6" fill="url(#pearl)"/><circle cx="464.4" cy="337.5" r="22.3" fill="url(#pearl)"/><circle cx="152.3" cy="381.4" r="22.3" fill="url(#pearl)"/><circle cx="439.3" cy="366.1" r="22.8" fill="url(#pearl)"/><circle cx="184.4" cy="401.9" r="22.8" fill="url(#pearl)"/><circle cx="404.6" cy="390.2" r="23.2" fill="url(#pearl)"/><circle cx="224.3" cy="415.6" r="23.2" fill="url(#pearl)"/><circle cx="362.8" cy="408.2" r="23.4" fill="url(#pearl)"/><circle cx="269.5" cy="421.3" r="23.4" fill="url(#pearl)"/><circle cx="316.7" cy="418.8" r="23.5" fill="url(#pearl)"/>
+      <rect x="282" y="408" width="36" height="22" rx="8" fill="url(#gold)"/>
+    </g>
+</svg>
