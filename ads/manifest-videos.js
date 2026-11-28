@@ -30,7 +30,7 @@ window.KEVI_AD_VIDEOS = [
  {
   "id": "collection-showcase",
   "name": "Collection showcase",
-  "seconds": 17.7,
+  "seconds": 15.8,
   "path": "videos/collection-showcase.mp4",
   "poster": "videos/collection-showcase.jpg",
   "width": 1080,

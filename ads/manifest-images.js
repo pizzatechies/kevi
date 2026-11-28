@@ -339,7 +339,7 @@ window.KEVI_AD_IMAGES = {
   },
   {
    "concept": "15-match-your-set",
-   "name": "Match your butterflies",
+   "name": "Match your reds",
    "format": "square",
    "path": "images/square/15-match-your-set.jpg",
    "width": 1080,
@@ -347,7 +347,7 @@ window.KEVI_AD_IMAGES = {
   },
   {
    "concept": "15-match-your-set",
-   "name": "Match your butterflies",
+   "name": "Match your reds",
    "format": "story",
    "path": "images/story/15-match-your-set.jpg",
    "width": 1080,
@@ -355,33 +355,33 @@ window.KEVI_AD_IMAGES = {
   },
   {
    "concept": "15-match-your-set",
-   "name": "Match your butterflies",
+   "name": "Match your reds",
    "format": "landscape",
    "path": "images/landscape/15-match-your-set.jpg",
    "width": 1200,
    "height": 628
   },
   {
-   "concept": "16-pearls-in-season",
-   "name": "Pearls are always in season",
+   "concept": "16-pearl-clover",
+   "name": "Pearl & silver, always in season",
    "format": "square",
-   "path": "images/square/16-pearls-in-season.jpg",
+   "path": "images/square/16-pearl-clover.jpg",
    "width": 1080,
    "height": 1080
   },
   {
-   "concept": "16-pearls-in-season",
-   "name": "Pearls are always in season",
+   "concept": "16-pearl-clover",
+   "name": "Pearl & silver, always in season",
    "format": "story",
-   "path": "images/story/16-pearls-in-season.jpg",
+   "path": "images/story/16-pearl-clover.jpg",
    "width": 1080,
    "height": 1920
   },
   {
-   "concept": "16-pearls-in-season",
-   "name": "Pearls are always in season",
+   "concept": "16-pearl-clover",
+   "name": "Pearl & silver, always in season",
    "format": "landscape",
-   "path": "images/landscape/16-pearls-in-season.jpg",
+   "path": "images/landscape/16-pearl-clover.jpg",
    "width": 1200,
    "height": 628
   },
@@ -458,63 +458,97 @@ window.KEVI_AD_IMAGES = {
    "height": 628
   },
   {
-   "concept": "20-big-hoop-energy",
-   "name": "Big hoop energy",
+   "concept": "20-huggie-hoops",
+   "name": "Huggie hoop energy",
    "format": "square",
-   "path": "images/square/20-big-hoop-energy.jpg",
+   "path": "images/square/20-huggie-hoops.jpg",
    "width": 1080,
    "height": 1080
   },
   {
-   "concept": "20-big-hoop-energy",
-   "name": "Big hoop energy",
+   "concept": "20-huggie-hoops",
+   "name": "Huggie hoop energy",
    "format": "story",
-   "path": "images/story/20-big-hoop-energy.jpg",
+   "path": "images/story/20-huggie-hoops.jpg",
    "width": 1080,
    "height": 1920
   },
   {
-   "concept": "20-big-hoop-energy",
-   "name": "Big hoop energy",
+   "concept": "20-huggie-hoops",
+   "name": "Huggie hoop energy",
    "format": "landscape",
-   "path": "images/landscape/20-big-hoop-energy.jpg",
+   "path": "images/landscape/20-huggie-hoops.jpg",
+   "width": 1200,
+   "height": 628
+  },
+  {
+   "concept": "21-feeling-lucky",
+   "name": "Feeling lucky? Clover bracelets",
+   "format": "square",
+   "path": "images/square/21-feeling-lucky.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "concept": "21-feeling-lucky",
+   "name": "Feeling lucky? Clover bracelets",
+   "format": "story",
+   "path": "images/story/21-feeling-lucky.jpg",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "concept": "21-feeling-lucky",
+   "name": "Feeling lucky? Clover bracelets",
+   "format": "landscape",
+   "path": "images/landscape/21-feeling-lucky.jpg",
+   "width": 1200,
+   "height": 628
+  },
+  {
+   "concept": "22-heart-huggies",
+   "name": "Wear your heart on your ears",
+   "format": "square",
+   "path": "images/square/22-heart-huggies.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "concept": "22-heart-huggies",
+   "name": "Wear your heart on your ears",
+   "format": "story",
+   "path": "images/story/22-heart-huggies.jpg",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "concept": "22-heart-huggies",
+   "name": "Wear your heart on your ears",
+   "format": "landscape",
+   "path": "images/landscape/22-heart-huggies.jpg",
    "width": 1200,
    "height": 628
   }
  ],
  "listings": [
   {
-   "id": "KV-E01",
-   "name": "Golden Hoop Earrings",
-   "path": "images/listings/kv-e01.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
-   "id": "KV-E02",
-   "name": "Pearl Drop Earrings",
-   "path": "images/listings/kv-e02.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
-   "id": "KV-E03",
-   "name": "Golden Heart Dangle Earrings",
-   "path": "images/listings/kv-e03.jpg",
+   "id": "KV-E05",
+   "name": "Princess-Cut Crystal Huggie Earrings",
+   "path": "images/listings/kv-e05.jpg",
    "width": 1080,
    "height": 1080
   },
   {
    "id": "KV-E04",
-   "name": "Silver Crystal Teardrop Earrings",
+   "name": "Red Heart Crystal Huggie Earrings",
    "path": "images/listings/kv-e04.jpg",
    "width": 1080,
    "height": 1080
   },
   {
-   "id": "KV-E05",
-   "name": "Pink Butterfly Stud Earrings",
-   "path": "images/listings/kv-e05.jpg",
+   "id": "KV-E03",
+   "name": "Red & Purple Crystal Huggie Earrings",
+   "path": "images/listings/kv-e03.jpg",
    "width": 1080,
    "height": 1080
   },
@@ -548,29 +582,29 @@ window.KEVI_AD_IMAGES = {
   },
   {
    "id": "KV-B01",
-   "name": "Gold Chain Bracelet",
+   "name": "Black & Gold Clover Bracelet",
    "path": "images/listings/kv-b01.jpg",
    "width": 1080,
    "height": 1080
   },
   {
    "id": "KV-B02",
-   "name": "Rainbow Beaded Charm Bracelet",
+   "name": "Red Clover Bracelet",
    "path": "images/listings/kv-b02.jpg",
    "width": 1080,
    "height": 1080
   },
   {
-   "id": "KV-B03",
-   "name": "Twisted Silver Bangle",
-   "path": "images/listings/kv-b03.jpg",
+   "id": "KV-B04",
+   "name": "White Pearl Clover Bracelet",
+   "path": "images/listings/kv-b04.jpg",
    "width": 1080,
    "height": 1080
   },
   {
-   "id": "KV-B04",
-   "name": "Pearl Bead Bracelet",
-   "path": "images/listings/kv-b04.jpg",
+   "id": "KV-B05",
+   "name": "Silver Sunburst Clover Bracelet",
+   "path": "images/listings/kv-b05.jpg",
    "width": 1080,
    "height": 1080
   }
