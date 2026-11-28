@@ -3,7 +3,7 @@
    Edit freely. Prices: earrings KSh 250–300, necklaces KSh 250, bracelets KSh 200. */
 window.KEVI_AD_COPY = {
   whatsapp: "0728 170 694",
-  site: "pizzatechies.github.io/kevi",
+  site: "kevicollection.dpdns.org",
 
   taglines: [
     "Look expensive. Pay from KSh 200.",
@@ -74,7 +74,7 @@ window.KEVI_AD_COPY = {
         { title: "7. Day to night", text: "HOOK: \"Office to dinner, KSh 250 switch\"\nSHOTS: pearl drops at the desk → swap to golden hoops for the evening\nEND: both prices on screen" },
         { title: "8. Gifting reaction", text: "HOOK: \"Surprising my bestie with matching bracelets\"\nSHOTS: wrapping → handing over → reaction (with permission)\nEND: \"KSh 200 each · WhatsApp 0728 170 694\"" },
         { title: "9. Which one for your bestie?", text: "HOOK: \"Pick one for your bestie 👇\"\nSHOTS: 3 pieces side by side, numbered 1, 2, 3\nCAPTION: \"Comment the number + tag them\" (drives comments)" },
-        { title: "10. How to order in 15 seconds", text: "HOOK: \"Ordering jewellery has never been this easy\"\nSHOTS: screen-record the website → add to bag → tap 'Send order on WhatsApp' → message opens\nEND: \"pizzatechies.github.io/kevi\" (link in bio)" },
+        { title: "10. How to order in 15 seconds", text: "HOOK: \"Ordering jewellery has never been this easy\"\nSHOTS: screen-record the website → add to bag → tap 'Send order on WhatsApp' → message opens\nEND: \"kevicollection.dpdns.org\" (link in bio)" },
         { title: "11. Bei ni ngapi? (street)", text: "HOOK: \"Bei ni ngapi?\" — ask friends/passers-by to guess (with permission)\nSHOTS: guesses (\"1,500?\" \"2k?\")\nREVEAL: \"KSh 250 tu!\"\nCAPTION in Swahili/Sheng" },
         { title: "12. Care tips", text: "HOOK: \"3 ways to keep your jewellery shining ✨\"\n1. Take it off before showering or the gym\n2. Perfume & lotion first, jewellery last\n3. Store each piece in a pouch\nEND: \"Shop from KSh 200 — WhatsApp 0728 170 694\"" },
       ],
@@ -106,7 +106,7 @@ window.KEVI_AD_COPY = {
         { title: "Poll", text: "Hoops or pearls? 🤔 [POLL: Hoops 💛 / Pearls 🤍]" },
         { title: "Quiz", text: "Guess the price of this necklace 👀 [QUIZ: KSh 1,500 / KSh 800 / KSh 250 ✅]" },
         { title: "Question box", text: "What should we stock next? 💬 [QUESTION BOX]" },
-        { title: "Link sticker", text: "Shop every piece here 👇 [LINK: pizzatechies.github.io/kevi]" },
+        { title: "Link sticker", text: "Shop every piece here 👇 [LINK: kevicollection.dpdns.org]" },
         { title: "Countdown", text: "New pieces dropping soon ⏳ [COUNTDOWN: New drop]" },
         { title: "Slider", text: "How much do you love this butterfly set? [EMOJI SLIDER 🦋]" },
         { title: "Order reminder", text: "Order for Christmas early 🎁 WhatsApp 0728 170 694 — we confirm delivery to your area." },
@@ -118,7 +118,7 @@ window.KEVI_AD_COPY = {
       title: "Facebook page & group posts",
       tip: "Post in your page and in local buy-and-sell / campus / estate groups (follow each group's rules). Use the landscape or square ads.",
       items: [
-        { title: "Intro", text: "Hello everyone! 👋 Ke Vi Collection sells affordable jewellery that looks expensive:\n💛 Earrings — KSh 250–300\n💛 Necklaces — KSh 250\n💛 Bracelets — KSh 200\nWe deliver across Kenya and you pay via M-Pesa. Order on WhatsApp 0728 170 694 or see everything at pizzatechies.github.io/kevi" },
+        { title: "Intro", text: "Hello everyone! 👋 Ke Vi Collection sells affordable jewellery that looks expensive:\n💛 Earrings — KSh 250–300\n💛 Necklaces — KSh 250\n💛 Bracelets — KSh 200\nWe deliver across Kenya and you pay via M-Pesa. Order on WhatsApp 0728 170 694 or see everything at kevicollection.dpdns.org" },
         { title: "Full look", text: "The full look for KSh 700 😍 Earrings + necklace + bracelet, matching and ready to wear. Choose the Pearl, Butterfly or Sweetheart set. WhatsApp 0728 170 694 ✨" },
         { title: "Gift", text: "Looking for a gift under KSh 300? 🎁 Our heart dangle earrings (KSh 280) and heart pendant necklace (KSh 250) are perfect for birthdays and besties. Inbox us or WhatsApp 0728 170 694." },
         { title: "Group post (buy & sell)", text: "Affordable jewellery 💛 Earrings from KSh 250, necklaces KSh 250, bracelets KSh 200. Delivery across Kenya, payment via M-Pesa. WhatsApp 0728 170 694 for photos and orders." },
@@ -190,7 +190,7 @@ window.KEVI_AD_COPY = {
         { title: "7", text: "Pearls 🤍 or gold 💛? Reply with your pick." },
         { title: "8", text: "Delivery across Kenya 🚚 Pay via M-Pesa. Reply to order." },
         { title: "9", text: "Pendeza bila kuumiza mfuko ✨ Hereni, mikufu na bangili kuanzia KSh 200. Nitumie ujumbe kuagiza." },
-        { title: "10", text: "Shop all pieces here 👉 pizzatechies.github.io/kevi" },
+        { title: "10", text: "Shop all pieces here 👉 kevicollection.dpdns.org" },
         { title: "11", text: "Christmas gifts from KSh 200 🎄 Order early!" },
         { title: "12", text: "Comrades 📚 jewellery from KSh 200 — reply to order." },
       ],
@@ -200,7 +200,7 @@ window.KEVI_AD_COPY = {
       title: "WhatsApp broadcast messages",
       tip: "Only message people who saved your number / agreed to receive updates. Keep it to about one broadcast a week.",
       items: [
-        { title: "New stock", text: "Hi 👋 It's Ke Vi Collection! New pieces just landed ✨\n💛 Earrings KSh 250–300\n💛 Necklaces KSh 250\n💛 Bracelets KSh 200\nSee everything here: pizzatechies.github.io/kevi\nReply with the product code to order 💬" },
+        { title: "New stock", text: "Hi 👋 It's Ke Vi Collection! New pieces just landed ✨\n💛 Earrings KSh 250–300\n💛 Necklaces KSh 250\n💛 Bracelets KSh 200\nSee everything here: kevicollection.dpdns.org\nReply with the product code to order 💬" },
         { title: "Sets", text: "Hi 👋 Have you seen our matching sets? Earrings + necklace + bracelet from KSh 700 😍 Reply 'SET' and I'll send photos." },
         { title: "Festive", text: "Hi 👋 Christmas is coming 🎄 Get your gifts from KSh 200 — earrings, necklaces and bracelets. Order early so it arrives in time. Reply to order 🎁" },
         { title: "Payday", text: "Hi 👋 Payday treat? ✨ Jewellery from KSh 200 at Ke Vi Collection. Reply 'SHOW ME' for photos." },

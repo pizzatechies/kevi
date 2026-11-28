@@ -2,7 +2,7 @@
 
 All captions, ad texts and listing texts in one place. The same content (with copy buttons, images and videos) is on the Ad Kit page: `ads/index.html`.
 
-WhatsApp: **0728 170 694** · Website: **pizzatechies.github.io/kevi**
+WhatsApp: **0728 170 694** · Website: **kevicollection.dpdns.org**
 
 ## Contents
 
@@ -311,7 +311,7 @@ CAPTION: "Comment the number + tag them" (drives comments)
 ```
 HOOK: "Ordering jewellery has never been this easy"
 SHOTS: screen-record the website → add to bag → tap 'Send order on WhatsApp' → message opens
-END: "pizzatechies.github.io/kevi" (link in bio)
+END: "kevicollection.dpdns.org" (link in bio)
 ```
 
 **11. Bei ni ngapi? (street)**
@@ -477,7 +477,7 @@ What should we stock next? 💬 [QUESTION BOX]
 **Link sticker**
 
 ```
-Shop every piece here 👇 [LINK: pizzatechies.github.io/kevi]
+Shop every piece here 👇 [LINK: kevicollection.dpdns.org]
 ```
 
 **Countdown**
@@ -516,7 +516,7 @@ Hello everyone! 👋 Ke Vi Collection sells affordable jewellery that looks expe
 💛 Earrings — KSh 250–300
 💛 Necklaces — KSh 250
 💛 Bracelets — KSh 200
-We deliver across Kenya and you pay via M-Pesa. Order on WhatsApp 0728 170 694 or see everything at pizzatechies.github.io/kevi
+We deliver across Kenya and you pay via M-Pesa. Order on WhatsApp 0728 170 694 or see everything at kevicollection.dpdns.org
 ```
 
 **Full look**
@@ -810,7 +810,7 @@ Pendeza bila kuumiza mfuko ✨ Hereni, mikufu na bangili kuanzia KSh 200. Nitumi
 **10**
 
 ```
-Shop all pieces here 👉 pizzatechies.github.io/kevi
+Shop all pieces here 👉 kevicollection.dpdns.org
 ```
 
 **11**
@@ -837,7 +837,7 @@ Hi 👋 It's Ke Vi Collection! New pieces just landed ✨
 💛 Earrings KSh 250–300
 💛 Necklaces KSh 250
 💛 Bracelets KSh 200
-See everything here: pizzatechies.github.io/kevi
+See everything here: kevicollection.dpdns.org
 Reply with the product code to order 💬
 ```
 

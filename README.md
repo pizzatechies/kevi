@@ -3,19 +3,38 @@
 Affordable jewellery shop for Kenya — earrings (KSh 250–300), necklaces (KSh 250) and bracelets (KSh 200).
 Customers browse the site, add pieces to their bag, and the order opens in **WhatsApp 0728 170 694** with the items, codes and total already typed out.
 
-- **Shop:** `index.html` → https://pizzatechies.github.io/kevi/ (once GitHub Pages is on — see below)
-- **Ad kit:** `ads/index.html` → https://pizzatechies.github.io/kevi/ads/ — 60 image ads, 5 videos, 13 listing photos, 150+ captions and a 4-week posting plan
+- **Shop:** `index.html` → https://kevicollection.dpdns.org/
+- **Ad kit:** `ads/index.html` → https://kevicollection.dpdns.org/ads/ — 60 image ads, 5 videos, 13 listing photos, 150+ captions and a 4-week posting plan
 
 ---
 
-## 1. Put the site online (GitHub Pages, free)
+## 1. Hosting — GitHub Pages on kevicollection.dpdns.org
 
-1. On GitHub open **pizzatechies/kevi → Settings → Pages**.
-2. Under **Build and deployment** choose **Source: Deploy from a branch**.
-3. Pick the branch that has this code (e.g. `main`, or `claude/blissful-mayer-rzar03`) and the folder **/ (root)**. Click **Save**.
-4. After a minute or two the site is live at **https://pizzatechies.github.io/kevi/**.
+The site is hosted free on GitHub Pages and served on the custom domain **kevicollection.dpdns.org**
+(the `CNAME` file in this folder tells GitHub which domain to use).
 
-Every change you commit to that branch goes live automatically within a few minutes.
+**GitHub:** Settings → Pages
+- Source: **Deploy from a branch** → the branch with this code, folder **/ (root)**.
+- Custom domain: **kevicollection.dpdns.org** → Save. Once the DNS check passes, tick **Enforce HTTPS**.
+
+**DNS** (DigitalPlat dashboard → your domain `kevicollection.dpdns.org` → DNS records). Add these records for the domain itself (host/name `@`):
+
+| Type | Name | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| AAAA | @ | 2606:50c0:8000::153 |
+| AAAA | @ | 2606:50c0:8001::153 |
+| AAAA | @ | 2606:50c0:8002::153 |
+| AAAA | @ | 2606:50c0:8003::153 |
+| CNAME | www | pizzatechies.github.io |
+
+The AAAA (IPv6) and `www` records are optional but recommended. DNS changes can take from a few minutes up to 24 hours.
+GitHub then issues a free HTTPS certificate automatically. The old address https://pizzatechies.github.io/kevi/ redirects to the new domain.
+
+Every change you commit to the publishing branch goes live automatically within a few minutes.
 
 ## 2. Shop settings — `assets/js/config.js`
 
@@ -55,8 +74,8 @@ The product pictures that come with the site are illustrations. Replace them wit
 
 ## 4. Share links that open a product or category
 
-- Product: `https://pizzatechies.github.io/kevi/#product=KV-E01`
-- Category: `https://pizzatechies.github.io/kevi/#shop=bracelets`
+- Product: `https://kevicollection.dpdns.org/#product=KV-E01`
+- Category: `https://kevicollection.dpdns.org/#shop=bracelets`
 
 Customers can also tap **Share this piece** on any product.
 
@@ -91,6 +110,7 @@ Ad designs live in `tools/ads/concepts.js` (text and products per ad), `tools/ad
 ## Project structure
 
 ```
+CNAME                   custom domain for GitHub Pages
 index.html              the shop
 404.html                "page not found"
 assets/js/config.js     WhatsApp number, social links   <- edit
