@@ -688,34 +688,6 @@ window.KEVI_AD_IMAGES = {
    "height": 1080
   },
   {
-   "id": "KV-N01",
-   "name": "Dainty Heart Pendant Necklace",
-   "path": "images/listings/kv-n01.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
-   "id": "KV-N02",
-   "name": "Layered Gold Chain Necklace",
-   "path": "images/listings/kv-n02.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
-   "id": "KV-N03",
-   "name": "Pearl Drop Necklace",
-   "path": "images/listings/kv-n03.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
-   "id": "KV-N04",
-   "name": "Butterfly Pendant Necklace",
-   "path": "images/listings/kv-n04.jpg",
-   "width": 1080,
-   "height": 1080
-  },
-  {
    "id": "KV-B01",
    "name": "Black & Gold Clover Bracelet",
    "path": "images/listings/kv-b01.jpg",

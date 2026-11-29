@@ -897,7 +897,7 @@ Na 200 bob, unakaa fiti 😮‍💨 Bangili KSh 200 tu!
 **4**
 
 ```
-Bei ni ngapi? 👀 KSh 250 tu! Mkufu wa lulu, Ke Vi Collection.
+Bei ni ngapi? 👀 KSh 250 tu! Mkufu wa maua ya pinki, Ke Vi Collection.
 ```
 
 **5**
@@ -1236,102 +1236,6 @@ Five pink four-leaf clovers with beaded gold-tone edges on a fine stainless stee
 • Category: Necklaces
 • Finish: gold-tone
 • Product code: KV-N05
-
-Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
-More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
-```
-
-### KV-N01 — Dainty Heart Pendant Necklace (KSh 250)
-
-**Title**
-
-```
-Dainty Heart Pendant Necklace – KSh 250 | Ke Vi Collection
-```
-
-**Description**
-
-```
-Dainty Heart Pendant Necklace — brand new, from Ke Vi Collection.
-
-A fine gold-tone chain with a little heart pendant. Simple, cute and easy to wear every day.
-
-• Price: KSh 250
-• Category: Necklaces
-• Finish: gold-tone
-• Product code: KV-N01
-
-Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
-More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
-```
-
-### KV-N02 — Layered Gold Chain Necklace (KSh 250)
-
-**Title**
-
-```
-Layered Gold Chain Necklace – KSh 250 | Ke Vi Collection
-```
-
-**Description**
-
-```
-Layered Gold Chain Necklace — brand new, from Ke Vi Collection.
-
-Three layered chains in one — the stacked look without the tangle.
-
-• Price: KSh 250
-• Category: Necklaces
-• Finish: gold-tone
-• Product code: KV-N02
-
-Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
-More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
-```
-
-### KV-N03 — Pearl Drop Necklace (KSh 250)
-
-**Title**
-
-```
-Pearl Drop Necklace – KSh 250 | Ke Vi Collection
-```
-
-**Description**
-
-```
-Pearl Drop Necklace — brand new, from Ke Vi Collection.
-
-A single faux-pearl drop on a delicate chain.
-
-• Price: KSh 250
-• Category: Necklaces
-• Finish: gold-tone
-• Product code: KV-N03
-
-Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
-More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
-```
-
-### KV-N04 — Butterfly Pendant Necklace (KSh 250)
-
-**Title**
-
-```
-Butterfly Pendant Necklace – KSh 250 | Ke Vi Collection
-```
-
-**Description**
-
-```
-Butterfly Pendant Necklace — brand new, from Ke Vi Collection.
-
-A pink butterfly pendant on a gold-tone chain.
-
-• Price: KSh 250
-• Category: Necklaces
-• Finish: gold-tone
-• Product code: KV-N04
 
 Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
 More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.

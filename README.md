@@ -70,7 +70,7 @@ You can edit it right on GitHub: open the file → pencil icon ✏️ → change
 
 **Sets** ("Shop the look"): edit `KEVI_SETS` at the bottom of the file — list three product ids; the set price is the total of the items.
 
-Earrings, bracelets and the pink clover necklace use real photos of your stock. The other necklaces are still illustrations — replace them with real photos as soon as you have them.
+Every product uses a real photo of your stock.
 
 **Photo tips:** one product per photo, out of the plastic bag, in daylight, on a plain background. Square photos look best. A product can also show extra views: add `gallery: ["assets/img/products/full/your-photo.jpg"]`.
 
@@ -102,7 +102,6 @@ After changing products or prices you can re-create the ads. Needs Node.js 18+, 
 
 ```bash
 python3 tools/make-product-photos.py  # crop originals in tools/photos/ into product images
-node tools/gen-product-art.mjs     # necklace placeholder illustrations
 node tools/render-ads.cjs          # image ads + listing photos  -> ads/images/
 node tools/render-videos.cjs       # video ads                    -> ads/videos/
 node tools/build-ad-copy.cjs       # ads/AD-COPY.md

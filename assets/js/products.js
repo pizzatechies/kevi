@@ -174,48 +174,6 @@ window.KEVI_PRODUCTS = [
     inStock: true,
     added: "2026-11-29",
   },
-  /* Illustrations — replace each with a real photo when available.       */
-  {
-    id: "KV-N01",
-    name: "Dainty Heart Pendant Necklace",
-    category: "necklaces",
-    price: 250,
-    image: "assets/img/products/kv-n01.svg",
-    description: "A fine gold-tone chain with a little heart pendant. Simple, cute and easy to wear every day.",
-    badge: "Bestseller",
-    inStock: true,
-    added: "2026-11-20",
-  },
-  {
-    id: "KV-N02",
-    name: "Layered Gold Chain Necklace",
-    category: "necklaces",
-    price: 250,
-    image: "assets/img/products/kv-n02.svg",
-    description: "Three layered chains in one — the stacked look without the tangle.",
-    inStock: true,
-    added: "2026-11-22",
-  },
-  {
-    id: "KV-N03",
-    name: "Pearl Drop Necklace",
-    category: "necklaces",
-    price: 250,
-    image: "assets/img/products/kv-n03.svg",
-    description: "A single faux-pearl drop on a delicate chain.",
-    inStock: true,
-    added: "2026-11-24",
-  },
-  {
-    id: "KV-N04",
-    name: "Butterfly Pendant Necklace",
-    category: "necklaces",
-    price: 250,
-    image: "assets/img/products/kv-n04.svg",
-    description: "A pink butterfly pendant on a gold-tone chain.",
-    inStock: true,
-    added: "2026-11-26",
-  },
 
   /* ----------------------------- BRACELETS ---------------------------- */
   {

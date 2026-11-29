@@ -216,7 +216,7 @@ window.KEVI_AD_COPY = {
         { title: "1", text: "Pendeza bila kuumiza mfuko ✨ Hereni, mikufu na bangili kuanzia KSh 200." },
         { title: "2", text: "Bei poa, look ni fire 🔥 Agiza kupitia WhatsApp 0728 170 694." },
         { title: "3", text: "Na 200 bob, unakaa fiti 😮‍💨 Bangili KSh 200 tu!" },
-        { title: "4", text: "Bei ni ngapi? 👀 KSh 250 tu! Mkufu wa lulu, Ke Vi Collection." },
+        { title: "4", text: "Bei ni ngapi? 👀 KSh 250 tu! Mkufu wa maua ya pinki, Ke Vi Collection." },
         { title: "5", text: "Zawadi ya Krismasi kuanzia KSh 200 🎄 Agiza mapema!" },
         { title: "6", text: "Mrembo, hii ni yako 💛 Hereni za dhahabu (gold-tone) KSh 300." },
         { title: "7", text: "Tunatuma kote Kenya 🚚 Unalipa kwa M-Pesa. Rahisi sana!" },
