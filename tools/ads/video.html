@@ -64,6 +64,41 @@
   .scene.cta .pill { transform-origin: center; zoom: 1.15; }
   .scene.cta .chip { width: 124px; height: 124px; }
   .counter { font-family: "Playfair Display", serif; font-weight: 800; font-size: 190px; line-height: 1; }
+
+  /* ---------- extra themes ---------- */
+  #stage.cream.blush { background: radial-gradient(1100px 900px at 100% 0%, #FFF4EF, rgba(255,244,239,0) 55%), linear-gradient(160deg, #F9E1DA, #F2CFC6); }
+  #stage.cream.gold { background: radial-gradient(900px 700px at 20% 0%, #FFF2C4, rgba(255,242,196,0) 60%), linear-gradient(150deg, #F3D27C, #D9A847 60%, #C08A2D); }
+  #stage.noir { background: radial-gradient(1000px 700px at 50% 0%, rgba(201,151,63,.25), rgba(201,151,63,0) 60%), #0E0B0D; }
+  #stage.festive { background: radial-gradient(1000px 700px at 90% 0%, rgba(233,196,106,.28), rgba(233,196,106,0) 55%), radial-gradient(900px 700px at 0% 100%, #1D5440, rgba(29,84,64,0) 60%), #0F3326; }
+  #stage.cream.gold .big em, #stage.cream.gold .mid em { color: #5B1F3D; }
+  .mid em { font-style: italic; color: #F1D58E; }
+  .cream .mid em { color: #8A5F17; }
+  /* ---------- extra layouts ---------- */
+  .mini-grid { display: flex; flex-wrap: wrap; justify-content: center; gap: 34px; width: 1000px; }
+  .frame.mini { width: 290px; height: 290px; padding: 12px; border-radius: 40px; position: relative; }
+  .frame.mini img { border-radius: 30px; }
+  .num { position: absolute; left: -18px; top: -18px; width: 84px; height: 84px; border-radius: 50%; display: grid; place-items: center; color: #2A1A24;
+    font-family: "Playfair Display", serif; font-weight: 800; font-size: 48px; background: radial-gradient(circle at 35% 28%, #FFF0B8, #E2B654 55%, #B9862E);
+    box-shadow: 0 14px 30px -12px rgba(0,0,0,.6); }
+  .split { position: relative; display: flex; gap: 44px; align-items: flex-start; }
+  .opt { width: 440px; display: flex; flex-direction: column; align-items: center; gap: 22px; position: relative; }
+  .opt .frame { width: 440px; height: 440px; padding: 14px; border-radius: 44px; position: relative; }
+  .opt .frame img { border-radius: 32px; }
+  .opt p { font-size: 38px; font-weight: 600; line-height: 1.2; min-height: 2.4em; }
+  .vs { position: absolute; left: 50%; top: 220px; transform: translate(-50%, -50%); z-index: 3; width: 130px; height: 130px; border-radius: 50%; display: grid; place-items: center;
+    background: #2A1A24; color: #F1D58E; font-family: "Playfair Display", serif; font-weight: 800; font-size: 54px; box-shadow: 0 0 0 8px rgba(255,255,255,.9); }
+  .prow { display: flex; align-items: center; gap: 30px; width: 940px; background: #FBF6F0; color: #2A1A24; border-radius: 44px; padding: 22px 44px 22px 22px;
+    box-shadow: 0 30px 60px -30px rgba(0,0,0,.7); text-align: left; }
+  .prow img { width: 180px; height: 180px; border-radius: 30px; object-fit: cover; flex: none; }
+  .prow b { display: block; font-family: "Playfair Display", serif; font-weight: 800; font-size: 62px; line-height: 1.05; }
+  .prow small { display: block; font-size: 28px; color: #8A5F17; font-weight: 600; margin-top: 6px; }
+  .prow .pp { margin-left: auto; font-family: "Playfair Display", serif; font-weight: 800; font-size: 60px; white-space: nowrap; }
+  .trio { display: flex; gap: 28px; }
+  .trio .frame { width: 300px; height: 300px; padding: 12px; border-radius: 40px; position: relative; }
+  .trio .frame img { border-radius: 30px; }
+  .trio .tag { position: absolute; right: -10px; bottom: -22px; font-size: 38px; }
+  .fan { position: relative; width: 900px; height: 760px; }
+  .fan .frame { position: absolute; width: 520px; height: 520px; padding: 16px; border-radius: 50px; }
 </style>
 </head>
 <body>
@@ -163,6 +198,15 @@
     "full-look-700": buildFullLook,
     "collection-showcase": buildShowcase,
     "how-to-order": buildHowTo,
+    "clover-colours": buildClovers,
+    "huggies-every-mood": buildHuggies,
+    "this-or-that": buildThisOrThat,
+    "christmas-gifts": buildGifts,
+    "black-friday-everyday": buildEveryday,
+    "price-list": buildPriceList,
+    "comrade-budget": buildComrade,
+    "sheng-200-bob": buildSheng,
+    "stack-challenge": buildStack,
   };
 
   function buildReveal(o) {
@@ -265,6 +309,205 @@
       anim(n, [{ opacity: 0, transform: "translateX(-120px)" }, { opacity: 1, transform: "none" }], 2400 + i * 1500, 650);
     });
     ctaScene(8600, total, { line: "Start your order", head: "Earrings 250–300<br>Necklaces 250 · Bracelets 200" });
+    return total;
+  }
+
+
+  /* ---------- more videos (real products) ---------- */
+  const ALL = window.KEVI_PRODUCTS.filter((p) => p.inStock !== false);
+  const big = (p, w = 780) => `<div class="frame" style="width:${w}px;height:${w}px"><img src="${img(p)}"></div>`;
+  function catRange(cat) {
+    const ps = ALL.filter((p) => p.category === cat).map((p) => p.price);
+    if (!ps.length) return null;
+    const lo = Math.min(...ps), hi = Math.max(...ps);
+    return lo === hi ? money(lo) : `KSh ${lo}–${hi}`;
+  }
+  function priceRows(sc, t, labels = {}) {
+    const cats = window.KEVI_CATEGORIES.filter((c) => catRange(c.id));
+    const wrap = el(`<div style="display:grid;gap:30px"></div>`, sc);
+    cats.forEach((c, i) => {
+      const first = ALL.find((p) => p.category === c.id);
+      const r = el(`<div class="prow"><img src="${img(first)}"><div><b>${labels[c.id] || c.name}</b><small>${labels[c.id] ? c.name : (c.swahili || "")}</small></div><span class="pp">${catRange(c.id)}</span></div>`, wrap);
+      anim(r, [{ opacity: 0, transform: "translateX(-140px)" }, { opacity: 1, transform: "none" }], t + i * 550, 600);
+    });
+    return wrap;
+  }
+  function hookScene(t0, t1, head, sub, withLogo = true) {
+    const sc = scene(t0, t1);
+    if (withLogo) rise(el(logo(.8), sc), t0, 500);
+    rise(el(`<h1 class="big">${head}</h1>`, sc), t0 + 150);
+    if (sub) rise(el(`<p class="small">${sub}</p>`, sc), t0 + 450);
+    return sc;
+  }
+
+  function buildClovers() {
+    const ids = ["KV-B01", "KV-B02", "KV-B03", "KV-B04", "KV-B05"].filter((id) => P.get(id));
+    const names = { "KV-B01": "Black &amp; gold", "KV-B02": "Red", "KV-B03": "Navy blue", "KV-B04": "White pearl", "KV-B05": "Silver sunburst" };
+    const per = 1500, intro = 2200, grid = 2800, outro = 3400;
+    const total = intro + ids.length * per + grid + outro;
+    sparkles(total);
+    hookScene(0, intro, "Pick your <em>colour</em> 🍀", "Four-leaf clover bracelets · stainless steel");
+    ids.forEach((id, i) => {
+      const p = P.get(id), t0 = intro + i * per, sc = scene(t0, t0 + per);
+      el(`<p class="eyebrow">${i + 1} / ${ids.length}</p>`, sc);
+      zoom(el(big(p), sc), t0, per);
+      el(`<p class="mid">${names[id] || p.name}</p>`, sc);
+      pop(el(`<span class="tag" style="font-size:60px">${money(p.price)}</span>`, sc), t0 + 200, 400);
+    });
+    const tg = intro + ids.length * per, sg = scene(tg, tg + grid);
+    rise(el(`<p class="mid">Which one is <em>yours?</em></p>`, sg), tg, 400);
+    const g = el(`<div class="mini-grid"></div>`, sg);
+    ids.forEach((id, i) => pop(el(`<div class="frame mini"><img src="${img(P.get(id))}"><span class="num">${i + 1}</span></div>`, g), tg + 150 + i * 140, 450));
+    rise(el(`<p class="small">Comment your number 👇 · KSh 200 each</p>`, sg), tg + 900, 500);
+    ctaScene(total - outro, total, { head: "Clover bracelets<br>KSh 200 each" });
+    return total;
+  }
+
+  function buildHuggies() {
+    stage.classList.add("cream", "blush");
+    const list = ALL.filter((p) => p.category === "earrings");
+    const per = 950, intro = 2200, outro = 3400;
+    const total = intro + list.length * per + outro;
+    sparkles(total);
+    const lo = Math.min(...list.map((p) => p.price));
+    hookScene(0, intro, "Huggies for <em>every mood</em>", `${list.length} styles · from ${money(lo)}`);
+    list.forEach((p, i) => {
+      const t0 = intro + i * per, sc = scene(t0, t0 + per);
+      el(`<p class="eyebrow">${i + 1} / ${list.length}</p>`, sc);
+      anim(el(big(p, 760), sc), [{ transform: "scale(.96)" }, { transform: "scale(1.03)" }], t0, per, "linear");
+      el(`<p class="mid" style="font-size:62px">${p.name.replace(" Earrings", "")}</p>`, sc);
+      pop(el(`<span class="tag" style="font-size:58px">${money(p.price)}</span>`, sc), t0 + 120, 380);
+    });
+    ctaScene(total - outro, total, { head: "Which pair is<br>your vibe?" });
+    return total;
+  }
+
+  function buildThisOrThat() {
+    const pairs = [["KV-E04", "KV-E02"], ["KV-B03", "KV-B05"], ["KV-E01", "KV-E11"], ["KV-B02", "KV-B04"]]
+      .filter(([a, b]) => P.get(a) && P.get(b));
+    const per = 2700, intro = 2000, outro = 3400;
+    const total = intro + pairs.length * per + outro;
+    sparkles(total);
+    hookScene(0, intro, "This <em>or</em> that?", "Comment 1 or 2 👇");
+    pairs.forEach(([a, b], i) => {
+      const t0 = intro + i * per, sc = scene(t0, t0 + per);
+      rise(el(`<p class="eyebrow">Round ${i + 1}</p>`, sc), t0, 300, 20);
+      const sp = el(`<div class="split"></div>`, sc);
+      [a, b].forEach((id, k) => {
+        const p = P.get(id);
+        const o = el(`<div class="opt"><div class="frame"><img src="${img(p)}"><span class="num">${k + 1}</span></div><p>${p.name.replace(" Earrings", "").replace(" Bracelet", "")}</p><span class="tag" style="font-size:44px">${money(p.price)}</span></div>`, sp);
+        anim(o, [{ opacity: 0, transform: `translateX(${k ? 160 : -160}px)` }, { opacity: 1, transform: "none" }], t0 + 100 + k * 120, 600);
+      });
+      pop(el(`<span class="vs">VS</span>`, sp), t0 + 600, 450);
+      rise(el(`<p class="mid" style="font-size:70px">1 or 2? 👇</p>`, sc), t0 + 900, 500, 40);
+    });
+    ctaScene(total - outro, total, { head: "Why not<br>both? 😉" });
+    return total;
+  }
+
+  function buildGifts() {
+    stage.classList.add("festive");
+    const picks = [["KV-B01", "For your bestie"], ["KV-E04", "For your sister"], ["KV-B04", "For mum"], ["KV-N05", "For wifey"]].filter(([id]) => P.get(id));
+    const per = 2100, intro = 2400, outro = 3400;
+    const total = intro + picks.length * per + outro;
+    sparkles(total);
+    hookScene(0, intro, "Christmas gifts <em>under KSh 300</em> 🎄", "Gift ideas everyone will love");
+    picks.forEach(([id, who], i) => {
+      const p = P.get(id), t0 = intro + i * per, sc = scene(t0, t0 + per);
+      rise(el(`<p class="eyebrow" style="font-size:40px">🎁 ${who}</p>`, sc), t0, 400, 30);
+      zoom(el(big(p, 740), sc), t0, per);
+      el(`<p class="mid" style="font-size:64px">${p.name}</p>`, sc);
+      pop(el(`<span class="tag" style="font-size:60px">${money(p.price)}</span>`, sc), t0 + 350, 420);
+    });
+    ctaScene(total - outro, total, { line: "Order gifts on WhatsApp", head: "Gifts sorted<br>from KSh 200" });
+    return total;
+  }
+
+  function buildEveryday() {
+    stage.classList.add("noir");
+    const total = 14200;
+    sparkles(total);
+    hookScene(0, 2200, "Missed <em>Black Friday?</em>", "Relax 😌", true);
+    const s1 = scene(2200, 4600);
+    rise(el(`<h1 class="big">Our prices are<br><em>low every day.</em></h1>`, s1), 2300);
+    const s2 = scene(4600, 10800);
+    rise(el(`<p class="eyebrow">Every day at Ke Vi</p>`, s2), 4650, 400, 30);
+    priceRows(s2, 4900);
+    rise(el(`<p class="small">Plus sets from KSh 400 · Pay via M-Pesa</p>`, s2), 6800, 500);
+    ctaScene(10800, total, { head: "No countdown.<br>No stress." });
+    return total;
+  }
+
+  function buildPriceList() {
+    const total = 12800;
+    sparkles(total);
+    hookScene(0, 2200, "Ke Vi <em>price list</em> 📌", "Save this for payday");
+    const s1 = scene(2200, 9400);
+    rise(el(`<p class="eyebrow">Ke Vi Collection</p>`, s1), 2250, 400, 30);
+    priceRows(s1, 2500);
+    const d = el(`<div class="trio" style="margin-top:20px"></div>`, s1);
+    ["KV-E06", "KV-N05", "KV-B03"].filter((id) => P.get(id)).forEach((id, i) => pop(el(`<div class="frame"><img src="${img(P.get(id))}"></div>`, d), 4600 + i * 220, 450));
+    rise(el(`<p class="small">Delivery fee confirmed on WhatsApp</p>`, s1), 5600, 500);
+    ctaScene(9400, total, { head: "Screenshot &amp;<br>send to order" });
+    return total;
+  }
+
+  function buildComrade() {
+    stage.classList.add("cream");
+    const total = 12600;
+    sparkles(total);
+    hookScene(0, 2000, "Comrade <em>budget?</em> 📚", "");
+    const s1 = scene(2000, 3900);
+    rise(el(`<h1 class="big">Queen <em>look.</em> 👑</h1>`, s1), 2100);
+    const s2 = scene(3900, 9200);
+    rise(el(`<p class="mid">Everything here is<br><em>under KSh 300</em></p>`, s2), 3950, 450);
+    const t = el(`<div class="trio"></div>`, s2);
+    ["KV-E07", "KV-B03", "KV-N05"].filter((id) => P.get(id)).forEach((id, i) => {
+      const p = P.get(id);
+      pop(el(`<div class="frame"><img src="${img(p)}"><span class="tag">${money(p.price)}</span></div>`, t), 4400 + i * 450, 500);
+    });
+    rise(el(`<p class="small" style="margin-top:30px">Tag your campus bestie 👇</p>`, s2), 6200, 500);
+    ctaScene(9200, total, { head: "Jewellery<br>from KSh 200" });
+    return total;
+  }
+
+  function buildSheng() {
+    stage.classList.add("cream", "gold");
+    const total = 13000;
+    sparkles(total);
+    hookScene(0, 2100, "Na 200 bob…", "");
+    const s1 = scene(2100, 4200);
+    rise(el(`<h1 class="big">…unakaa <em>fiti.</em> 😮‍💨</h1>`, s1), 2200);
+    const s2 = scene(4200, 9600);
+    rise(el(`<p class="eyebrow">Bei poa</p>`, s2), 4250, 400, 30);
+    priceRows(s2, 4500, { earrings: "Hereni", necklaces: "Mikufu", bracelets: "Bangili" });
+    rise(el(`<p class="small">Tunatuma kote Kenya · Lipa kwa M-Pesa</p>`, s2), 6300, 500);
+    ctaScene(9600, total, { line: "Agiza kupitia WhatsApp", head: "Bei poa,<br>look ni fire 🔥", search: "Tutafute “Ke Vi Collection” kwa" });
+    return total;
+  }
+
+  function buildStack() {
+    const ids = ["KV-B01", "KV-B03", "KV-B05"].filter((id) => P.get(id));
+    const ps = ids.map((id) => P.get(id));
+    const total = 13400;
+    sparkles(total);
+    hookScene(0, 2200, "Stack <em>challenge</em> 💛", "How many is too many?");
+    const s1 = scene(2200, 9800);
+    rise(el(`<p class="eyebrow">Adding one at a time</p>`, s1), 2250, 400, 30);
+    const fan = el(`<div class="fan"></div>`, s1);
+    const spots = [["40px", "0px", -9], ["190px", "120px", 4], ["340px", "230px", -3]];
+    ps.forEach((p, i) => {
+      const [l, t, r] = spots[i];
+      const f = el(`<div class="frame" style="left:${l};top:${t};transform:rotate(${r}deg)"><img src="${img(p)}"></div>`, fan);
+      anim(f, [{ opacity: 0, transform: `translateY(-200px) rotate(${r - 20}deg) scale(.8)` }, { opacity: 1, transform: `rotate(${r}deg)` }], 2600 + i * 1600, 650);
+    });
+    const cnt = el(`<p class="counter" style="font-size:150px">KSh 0</p>`, s1);
+    ticks.push((ms) => {
+      const v = ps.reduce((sum, p, i) => sum + p.price * Math.max(0, Math.min(1, (ms - (2700 + i * 1600)) / 600)), 0);
+      cnt.textContent = money(Math.round(v / 10) * 10);
+    });
+    pop(el(`<span class="tag" style="font-size:52px">${ps.length} bracelets = ${money(ps.reduce((n, p) => n + p.price, 0))}</span>`, s1), 7600, 600);
+    ctaScene(9800, total, { head: "Stack yours<br>from KSh 200" });
     return total;
   }
 

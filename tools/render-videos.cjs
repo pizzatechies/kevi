@@ -16,6 +16,15 @@ const VIDEOS = [
   { id: "full-look-700", name: "The full look for KSh 700", seconds: null, poster: 0.5 },
   { id: "collection-showcase", name: "Collection showcase", seconds: null, poster: 0.2 },
   { id: "how-to-order", name: "How to order on WhatsApp", seconds: null, poster: 0.55 },
+  { id: "clover-colours", name: "Pick your colour (clover bracelets)", seconds: null, poster: 0.62 },
+  { id: "huggies-every-mood", name: "Huggies for every mood", seconds: null, poster: 0.3 },
+  { id: "this-or-that", name: "This or that? (comment 1 or 2)", seconds: null, poster: 0.3 },
+  { id: "christmas-gifts", name: "Christmas gifts under KSh 300", seconds: null, poster: 0.3 },
+  { id: "black-friday-everyday", name: "Missed Black Friday? Low prices every day", seconds: null, poster: 0.5 },
+  { id: "price-list", name: "Price list (save for payday)", seconds: null, poster: 0.45 },
+  { id: "comrade-budget", name: "Comrade budget, queen look", seconds: null, poster: 0.6 },
+  { id: "sheng-200-bob", name: "Na 200 bob, unakaa fiti (Sheng)", seconds: null, poster: 0.55 },
+  { id: "stack-challenge", name: "Bracelet stack challenge", seconds: null, poster: 0.62 },
 ];
 const TYPES = { ".html": "text/html", ".js": "text/javascript", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp" };
 

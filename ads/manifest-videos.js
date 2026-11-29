@@ -44,5 +44,86 @@ window.KEVI_AD_VIDEOS = [
   "poster": "videos/how-to-order.jpg",
   "width": 1080,
   "height": 1920
+ },
+ {
+  "id": "clover-colours",
+  "name": "Pick your colour (clover bracelets)",
+  "seconds": 15.9,
+  "path": "videos/clover-colours.mp4",
+  "poster": "videos/clover-colours.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "huggies-every-mood",
+  "name": "Huggies for every mood",
+  "seconds": 16.1,
+  "path": "videos/huggies-every-mood.mp4",
+  "poster": "videos/huggies-every-mood.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "this-or-that",
+  "name": "This or that? (comment 1 or 2)",
+  "seconds": 16.2,
+  "path": "videos/this-or-that.mp4",
+  "poster": "videos/this-or-that.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "christmas-gifts",
+  "name": "Christmas gifts under KSh 300",
+  "seconds": 14.2,
+  "path": "videos/christmas-gifts.mp4",
+  "poster": "videos/christmas-gifts.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "black-friday-everyday",
+  "name": "Missed Black Friday? Low prices every day",
+  "seconds": 14.2,
+  "path": "videos/black-friday-everyday.mp4",
+  "poster": "videos/black-friday-everyday.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "price-list",
+  "name": "Price list (save for payday)",
+  "seconds": 12.8,
+  "path": "videos/price-list.mp4",
+  "poster": "videos/price-list.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "comrade-budget",
+  "name": "Comrade budget, queen look",
+  "seconds": 12.6,
+  "path": "videos/comrade-budget.mp4",
+  "poster": "videos/comrade-budget.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "sheng-200-bob",
+  "name": "Na 200 bob, unakaa fiti (Sheng)",
+  "seconds": 13,
+  "path": "videos/sheng-200-bob.mp4",
+  "poster": "videos/sheng-200-bob.jpg",
+  "width": 1080,
+  "height": 1920
+ },
+ {
+  "id": "stack-challenge",
+  "name": "Bracelet stack challenge",
+  "seconds": 13.4,
+  "path": "videos/stack-challenge.mp4",
+  "poster": "videos/stack-challenge.jpg",
+  "width": 1080,
+  "height": 1920
  }
 ];

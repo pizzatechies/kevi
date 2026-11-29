@@ -9,6 +9,7 @@ WhatsApp: **0728 170 694** · Website: **kevicollection.dpdns.org**
 - [Taglines](#taglines)
 - [Hashtags](#hashtags)
 - [TikTok captions](#tiktok)
+- [Captions for the video ads](#video-captions)
 - [TikTok & Reels video ideas (scripts)](#video-ideas)
 - [Instagram captions (feed & Reels)](#instagram)
 - [Instagram & Facebook Stories](#instagram-stories)
@@ -222,6 +223,133 @@ Missed Black Friday? Relax 😌 our prices are Black Friday prices every single 
 Earrings 250–300 · Necklaces 250 · Bracelets 200
 WhatsApp 0728 170 694
 #blackfriday #kevicollection #jewellerykenya
+```
+
+<a id="video-captions"></a>
+## Captions for the video ads
+
+> Post the matching MP4 from the Video ads section with its caption. Add a trending sound inside TikTok/Instagram before posting — the videos are silent on purpose.
+
+**price-reveal.mp4**
+
+```
+Guess the price 👀 Drop your guess in the comments before the reveal!
+Every piece here is KSh 300 or less ✨
+Order on WhatsApp 0728 170 694
+#guesstheprice #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**price-reveal-swahili.mp4**
+
+```
+Bei ni ngapi? 👀 Kisia kwanza kwa comments!
+Hereni, mikufu na bangili — bei poa sana ✨
+Agiza kupitia WhatsApp 0728 170 694
+#beipoa #kevicollection #kenyantiktok #fyp
+```
+
+**full-look-700.mp4**
+
+```
+The full look for KSh 700 😍 Red heart huggies + pink clover necklace + red clover bracelet.
+Order the set on WhatsApp 0728 170 694
+#fulllook #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**collection-showcase.mp4**
+
+```
+The whole Ke Vi collection in one video ✨ Which one is your favourite? 👇
+Earrings from KSh 250 · Necklaces KSh 250 · Bracelets KSh 200
+WhatsApp 0728 170 694
+#kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**how-to-order.mp4**
+
+```
+Ordering is this easy 📲 Pick your piece, WhatsApp 0728 170 694, pay via M-Pesa. Done ✅
+Shop: kevicollection.dpdns.org
+#kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**clover-colours.mp4**
+
+```
+Pick your colour 🍀 Black & gold, red, navy, white pearl or silver?
+Comment your number 👇 KSh 200 each
+WhatsApp 0728 170 694
+#cloverbracelet #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**huggies-every-mood.mp4**
+
+```
+Huggies for every mood 💛 11 styles from KSh 250 — chunky, sparkly or sleek.
+Which pair is your vibe? 👇
+WhatsApp 0728 170 694
+#huggies #earrings #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**this-or-that.mp4**
+
+```
+This or that? 🤔 Comment 1 or 2 for every round 👇
+Everything here is under KSh 300
+WhatsApp 0728 170 694
+#thisorthat #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**christmas-gifts.mp4**
+
+```
+Christmas gifts under KSh 300 🎄🎁 For your bestie, sister, mum and wifey — sorted.
+Order early on WhatsApp 0728 170 694
+#christmasgiftskenya #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**black-friday-everyday.mp4**
+
+```
+Missed Black Friday? Relax 😌 Our prices are low every single day.
+Earrings 250–300 · Necklaces 250 · Bracelets 200
+WhatsApp 0728 170 694
+#blackfriday #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**price-list.mp4**
+
+```
+Save this price list for payday 📌
+Earrings KSh 250–300 · Necklaces KSh 250 · Bracelets KSh 200
+Screenshot & send it to WhatsApp 0728 170 694 to order
+#kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**comrade-budget.mp4**
+
+```
+Comrade budget, queen look 👑📚 Everything here is under KSh 300.
+Tag your campus bestie 👇
+WhatsApp 0728 170 694
+#comrades #campuslife #kevicollection #jewellerykenya #nairobitiktok #fyp
+```
+
+**sheng-200-bob.mp4**
+
+```
+Na 200 bob, unakaa fiti 😮‍💨✨ Bangili 200 · Mikufu 250 · Hereni 250–300
+Agiza kupitia WhatsApp 0728 170 694
+#beipoa #kevicollection #kenyantiktok #fyp
+```
+
+**stack-challenge.mp4**
+
+```
+Stack challenge 💛 How many bracelets is too many? None 😌
+3 clover bracelets = KSh 600
+WhatsApp 0728 170 694
+#braceletstack #kevicollection #jewellerykenya #nairobitiktok #fyp
 ```
 
 <a id="video-ideas"></a>
