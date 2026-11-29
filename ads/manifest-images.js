@@ -528,13 +528,106 @@ window.KEVI_AD_IMAGES = {
    "path": "images/landscape/22-heart-huggies.jpg",
    "width": 1200,
    "height": 628
+  },
+  {
+   "concept": "23-navy-clover",
+   "name": "Navy & gold, effortlessly classy",
+   "format": "square",
+   "path": "images/square/23-navy-clover.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "concept": "23-navy-clover",
+   "name": "Navy & gold, effortlessly classy",
+   "format": "story",
+   "path": "images/story/23-navy-clover.jpg",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "concept": "23-navy-clover",
+   "name": "Navy & gold, effortlessly classy",
+   "format": "landscape",
+   "path": "images/landscape/23-navy-clover.jpg",
+   "width": 1200,
+   "height": 628
+  },
+  {
+   "concept": "24-pink-clover-necklace",
+   "name": "Pretty in pink necklace",
+   "format": "square",
+   "path": "images/square/24-pink-clover-necklace.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "concept": "24-pink-clover-necklace",
+   "name": "Pretty in pink necklace",
+   "format": "story",
+   "path": "images/story/24-pink-clover-necklace.jpg",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "concept": "24-pink-clover-necklace",
+   "name": "Pretty in pink necklace",
+   "format": "landscape",
+   "path": "images/landscape/24-pink-clover-necklace.jpg",
+   "width": 1200,
+   "height": 628
+  },
+  {
+   "concept": "25-huggies-every-mood",
+   "name": "Huggies for every mood",
+   "format": "square",
+   "path": "images/square/25-huggies-every-mood.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "concept": "25-huggies-every-mood",
+   "name": "Huggies for every mood",
+   "format": "story",
+   "path": "images/story/25-huggies-every-mood.jpg",
+   "width": 1080,
+   "height": 1920
+  },
+  {
+   "concept": "25-huggies-every-mood",
+   "name": "Huggies for every mood",
+   "format": "landscape",
+   "path": "images/landscape/25-huggies-every-mood.jpg",
+   "width": 1200,
+   "height": 628
   }
  ],
  "listings": [
   {
+   "id": "KV-E01",
+   "name": "Crystal Solitaire Drop Huggie Earrings",
+   "path": "images/listings/kv-e01.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
    "id": "KV-E05",
    "name": "Princess-Cut Crystal Huggie Earrings",
    "path": "images/listings/kv-e05.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E06",
+   "name": "Gold Pavé Chunky Huggie Earrings",
+   "path": "images/listings/kv-e06.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E08",
+   "name": "Crystal Diamond-Drop Huggie Earrings",
+   "path": "images/listings/kv-e08.jpg",
    "width": 1080,
    "height": 1080
   },
@@ -546,9 +639,51 @@ window.KEVI_AD_IMAGES = {
    "height": 1080
   },
   {
+   "id": "KV-E02",
+   "name": "Black & White Baguette Huggie Earrings",
+   "path": "images/listings/kv-e02.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
    "id": "KV-E03",
    "name": "Red & Purple Crystal Huggie Earrings",
    "path": "images/listings/kv-e03.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E07",
+   "name": "Black Crystal Huggie Earrings",
+   "path": "images/listings/kv-e07.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E09",
+   "name": "Slim Crystal Pavé Huggie Earrings",
+   "path": "images/listings/kv-e09.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E10",
+   "name": "Crystal Bar Huggie Earrings",
+   "path": "images/listings/kv-e10.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-E11",
+   "name": "Gold Teardrop Huggie Earrings",
+   "path": "images/listings/kv-e11.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-N05",
+   "name": "Pink Clover Necklace",
+   "path": "images/listings/kv-n05.jpg",
    "width": 1080,
    "height": 1080
   },
@@ -591,6 +726,13 @@ window.KEVI_AD_IMAGES = {
    "id": "KV-B02",
    "name": "Red Clover Bracelet",
    "path": "images/listings/kv-b02.jpg",
+   "width": 1080,
+   "height": 1080
+  },
+  {
+   "id": "KV-B03",
+   "name": "Navy Blue Clover Bracelet",
+   "path": "images/listings/kv-b03.jpg",
    "width": 1080,
    "height": 1080
   },

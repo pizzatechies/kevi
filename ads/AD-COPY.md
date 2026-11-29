@@ -174,7 +174,7 @@ Order on WhatsApp 0728 170 694
 
 ```
 New in: four-leaf clover bracelets 🍀✨
-Black & gold · Red · White pearl · Silver sunburst — KSh 200 each
+Black & gold · Red · Navy · White pearl · Silver sunburst — KSh 200 each
 Which colour are you? 👇
 WhatsApp 0728 170 694
 #kevicollection #cloverbracelet #fyp
@@ -360,7 +360,7 @@ DM or WhatsApp 0728 170 694
 
 ```
 The Red Romance Set ❤️
-Red heart crystal huggies + heart pendant necklace + red clover bracelet = KSh 700
+Red heart crystal huggies + pink clover necklace + red clover bracelet = KSh 700
 Perfect for date night and gifting.
 Order on WhatsApp 0728 170 694
 #kevicollection #affordablejewellery
@@ -369,8 +369,8 @@ Order on WhatsApp 0728 170 694
 **Clover colours**
 
 ```
-Four-leaf clover bracelets 🍀 in four colours:
-Black & gold · Red · White pearl · Silver sunburst
+Four-leaf clover bracelets 🍀 in five colours:
+Black & gold · Red · Navy · White pearl · Silver sunburst
 Stainless steel, KSh 200 each. Which one is yours?
 WhatsApp 0728 170 694
 #cloverbracelet #kevicollection
@@ -522,7 +522,7 @@ We deliver across Kenya and you pay via M-Pesa. Order on WhatsApp 0728 170 694 o
 **Full look**
 
 ```
-The full look for KSh 700 😍 Red heart crystal huggies + heart pendant necklace + red clover bracelet — the Red Romance Set. Or go Black & Gold for KSh 750. WhatsApp 0728 170 694 ✨
+The full look for KSh 700 😍 Red heart crystal huggies + pink clover necklace + red clover bracelet — the Red Romance Set. Or grab the Black & Gold Duo for KSh 450. WhatsApp 0728 170 694 ✨
 ```
 
 **Gift**
@@ -548,7 +548,7 @@ Comrades! 📚 Look good without stressing your budget — jewellery from KSh 20
 ```
 Which would you rock? 🤔
 1️⃣ Red Romance set
-2️⃣ Black & Gold set
+2️⃣ Black & Gold Duo
 3️⃣ Gold & Silver Clover Duo
 Comment your number 👇
 ```
@@ -604,7 +604,7 @@ BUTTON: Send WhatsApp message
 **Ad 2 — Full look KSh 700**
 
 ```
-PRIMARY TEXT: Earrings + necklace + bracelet for KSh 700 😍 The Red Romance Set: red heart crystal huggies, heart pendant necklace and red clover bracelet. Order in one WhatsApp message.
+PRIMARY TEXT: Earrings + necklace + bracelet for KSh 700 😍 The Red Romance Set: red heart crystal huggies, pink clover necklace and red clover bracelet. Order in one WhatsApp message.
 HEADLINE: The full look for KSh 700
 DESCRIPTION: Matching sets, ready to wear
 CREATIVE: 05-full-look-700 or video full-look-700
@@ -697,14 +697,14 @@ e.g. Red Clover Bracelet – KSh 200 | Ke Vi Collection
 
 ```
 TITLE: Jewellery Set (Earrings + Necklace + Bracelet) – from KSh 700
-DESCRIPTION: Matching sets: Red Romance (KSh 700) or Black & Gold (KSh 750). Brand new fashion jewellery. Delivery across Kenya (fee depends on location), payment via M-Pesa. Message me to order or WhatsApp 0728 170 694.
+DESCRIPTION: Matching sets: Red Romance (KSh 700), Black & Gold Duo (KSh 450) or Navy & Gold Duo (KSh 500). Brand new fashion jewellery. Delivery across Kenya (fee depends on location), payment via M-Pesa. Message me to order or WhatsApp 0728 170 694.
 ```
 
 **Bracelets listing**
 
 ```
 TITLE: Four-Leaf Clover Bracelets – KSh 200 each
-DESCRIPTION: Stainless steel clover bracelets in black & gold, red, white pearl and silver sunburst. KSh 200 each — 3 for KSh 600. Brand new, adjustable. Delivery across Kenya. WhatsApp 0728 170 694.
+DESCRIPTION: Stainless steel clover bracelets in black & gold, red, navy, white pearl and silver sunburst. KSh 200 each — 3 for KSh 600. Brand new, adjustable. Delivery across Kenya. WhatsApp 0728 170 694.
 ```
 
 **Auto-reply**
@@ -953,6 +953,30 @@ Pendeza kila siku na Ke Vi Collection 💛
 
 Photos: `ads/images/listings/`.
 
+### KV-E01 — Crystal Solitaire Drop Huggie Earrings (KSh 300)
+
+**Title**
+
+```
+Crystal Solitaire Drop Huggie Earrings – KSh 300 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Crystal Solitaire Drop Huggie Earrings — brand new, from Ke Vi Collection.
+
+A big round sparkling crystal hanging from a pavé gold-tone huggie. Statement shine for weddings, parties and date nights.
+
+• Price: KSh 300
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E01
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
 ### KV-E05 — Princess-Cut Crystal Huggie Earrings (KSh 300)
 
 **Title**
@@ -972,6 +996,54 @@ Wide gold-tone huggie hoops lined with square princess-cut crystals. Big sparkle
 • Category: Earrings
 • Finish: gold-tone
 • Product code: KV-E05
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E06 — Gold Pavé Chunky Huggie Earrings (KSh 300)
+
+**Title**
+
+```
+Gold Pavé Chunky Huggie Earrings – KSh 300 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Gold Pavé Chunky Huggie Earrings — brand new, from Ke Vi Collection.
+
+Bold, chunky gold-tone huggies with a line of tiny sparkling stones. Looks expensive from every angle.
+
+• Price: KSh 300
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E06
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E08 — Crystal Diamond-Drop Huggie Earrings (KSh 300)
+
+**Title**
+
+```
+Crystal Diamond-Drop Huggie Earrings – KSh 300 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Crystal Diamond-Drop Huggie Earrings — brand new, from Ke Vi Collection.
+
+Little diamond-shaped crystal links that drop from a gold-tone huggie. Playful and eye-catching.
+
+• Price: KSh 300
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E08
 
 Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
 More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
@@ -1001,6 +1073,30 @@ Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
 More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
 ```
 
+### KV-E02 — Black & White Baguette Huggie Earrings (KSh 250)
+
+**Title**
+
+```
+Black & White Baguette Huggie Earrings – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Black & White Baguette Huggie Earrings — brand new, from Ke Vi Collection.
+
+Alternating black and clear baguette crystals on gold-tone huggies. Classy, modern and goes with everything.
+
+• Price: KSh 250
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E02
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
 ### KV-E03 — Red & Purple Crystal Huggie Earrings (KSh 250)
 
 **Title**
@@ -1020,6 +1116,126 @@ Gold-tone huggies set with a red crystal and a purple crystal, finished with tin
 • Category: Earrings
 • Finish: gold-tone
 • Product code: KV-E03
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E07 — Black Crystal Huggie Earrings (KSh 250)
+
+**Title**
+
+```
+Black Crystal Huggie Earrings – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Black Crystal Huggie Earrings — brand new, from Ke Vi Collection.
+
+Slim gold-tone huggies channel-set with black crystals. Subtle, sleek and everyday-ready.
+
+• Price: KSh 250
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E07
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E09 — Slim Crystal Pavé Huggie Earrings (KSh 250)
+
+**Title**
+
+```
+Slim Crystal Pavé Huggie Earrings – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Slim Crystal Pavé Huggie Earrings — brand new, from Ke Vi Collection.
+
+Delicate gold-tone huggies lined with clear stones. The perfect everyday sparkle.
+
+• Price: KSh 250
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E09
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E10 — Crystal Bar Huggie Earrings (KSh 250)
+
+**Title**
+
+```
+Crystal Bar Huggie Earrings – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Crystal Bar Huggie Earrings — brand new, from Ke Vi Collection.
+
+Long gold-tone bars lined with clear crystals that hug the ear. Sleek and modern.
+
+• Price: KSh 250
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E10
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-E11 — Gold Teardrop Huggie Earrings (KSh 250)
+
+**Title**
+
+```
+Gold Teardrop Huggie Earrings – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Gold Teardrop Huggie Earrings — brand new, from Ke Vi Collection.
+
+Smooth, polished gold-tone teardrop huggies. Minimal, chunky and always in style.
+
+• Price: KSh 250
+• Category: Earrings
+• Finish: gold-tone
+• Product code: KV-E11
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
+### KV-N05 — Pink Clover Necklace (KSh 250)
+
+**Title**
+
+```
+Pink Clover Necklace – KSh 250 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Pink Clover Necklace — brand new, from Ke Vi Collection.
+
+Five pink four-leaf clovers with beaded gold-tone edges on a fine stainless steel chain.
+
+• Price: KSh 250
+• Category: Necklaces
+• Finish: gold-tone
+• Product code: KV-N05
 
 Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
 More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
@@ -1169,6 +1385,30 @@ Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
 More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
 ```
 
+### KV-B03 — Navy Blue Clover Bracelet (KSh 200)
+
+**Title**
+
+```
+Navy Blue Clover Bracelet – KSh 200 | Ke Vi Collection
+```
+
+**Description**
+
+```
+Navy Blue Clover Bracelet — brand new, from Ke Vi Collection.
+
+Deep navy four-leaf clovers with beaded gold-tone edges on a stainless steel chain, with extender.
+
+• Price: KSh 200
+• Category: Bracelets
+• Finish: gold-tone
+• Product code: KV-B03
+
+Delivery across Kenya (fee depends on your location). Payment via M-Pesa.
+More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0728 170 694.
+```
+
 ### KV-B04 — White Pearl Clover Bracelet (KSh 200)
 
 **Title**
@@ -1225,7 +1465,7 @@ More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0
 | Mon 30 Nov | TikTok: video price-reveal · IG/FB feed: 11-black-friday-everyday (Cyber Monday angle) · WA Status: 06-price-list |
 | Tue 1 Dec | TikTok: video idea 1 (Guess the price, real product) · IG Story: poll gold vs silver · Jiji: post all bracelet listings |
 | Wed 2 Dec | TikTok: video full-look-700 · IG feed: 05-full-look-700 · FB group post: Price list |
-| Thu 3 Dec | TikTok: video idea 5 (stack challenge) · IG Reel: 04-bracelets-200 · Marketplace: post all earring listings |
+| Thu 3 Dec | TikTok: video idea 5 (stack challenge) · IG Reel: 04-bracelets-200 · IG feed: 23-navy-clover · Marketplace: post all earring listings |
 | Fri 4 Dec | TikTok: video idea 7 (day to night) · IG feed: 20-huggie-hoops · WA broadcast: New stock |
 | Sat 5 Dec | TikTok: video collection-showcase · FB: Engagement post (which set?) · WA Status: 02-earrings-from-250 |
 | Sun 6 Dec | TikTok: video idea 12 (care tips) · IG Story: question box 'what should we stock next?' · IG feed: 21-feeling-lucky |
@@ -1238,13 +1478,13 @@ More earrings, necklaces and bracelets from KSh 200 — message me or WhatsApp 0
 | Sun 13 Dec | TikTok: video idea 3 (rate how expensive) · FB: Care tips post |
 | Mon 14 Dec | Festive push starts — TikTok: festive caption + collection-showcase · IG/FB: 10-festive-gifts · Start Meta Ad 3 (Gifts) |
 | Tue 15 Dec | TikTok: video idea 8 (gifting reaction) · IG: 09-gifts-under-300 · WA broadcast: Festive |
-| Wed 16 Dec | TikTok: video full-look-700 (repost with new sound) · IG Story: quiz guess the price |
+| Wed 16 Dec | TikTok: video full-look-700 (repost with new sound) · IG Story: quiz guess the price · IG feed: 24-pink-clover-necklace |
 | Thu 17 Dec | TikTok: video idea 11 (Bei ni ngapi street) · IG: 17-200-bob-sheng · Jiji: renew/boost top ads |
 | Fri 18 Dec | TikTok: video price-reveal · IG/FB: 05-full-look-700 · WA Status: 10-festive-gifts |
 | Sat 19 Dec | TikTok: video idea 4 (packing Christmas orders) · IG: 22-heart-huggies · FB group: Festive post |
 | Sun 20 Dec | TikTok: video idea 9 · IG: 16-pearl-clover · IG Story: countdown 'last orders for Christmas delivery' |
 | Mon 21 Dec | TikTok: 'last-minute gifts under KSh 300' · IG/FB: 09-gifts-under-300 · WA Status: delivery reminder |
-| Tue 22 Dec | TikTok: video collection-showcase · IG: 08-new-drop · Marketplace: renew listings |
+| Tue 22 Dec | TikTok: video collection-showcase · IG: 08-new-drop · WA Status: 25-huggies-every-mood · Marketplace: renew listings |
 | Wed 23 Dec | TikTok: video idea 7 · IG Story: 'still delivering? ask us' · WA broadcast reminder (only if not sent this week) |
 | Thu 24 Dec | TikTok: festive GRWM · IG/FB: 10-festive-gifts |
 | Fri 25 Dec | Christmas 🎄 — post a thank-you message on all platforms, no hard sell |
