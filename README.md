@@ -4,7 +4,7 @@ Affordable jewellery shop for Kenya — earrings (KSh 250–300), necklaces (KSh
 Customers browse the site, add pieces to their bag, and the order opens in **WhatsApp 0728 170 694** with the items, codes and total already typed out.
 
 - **Shop:** `index.html` → https://kevicollection.dpdns.org/
-- **Ad kit:** `ads/index.html` → https://kevicollection.dpdns.org/ads/ — 66 image ads, 5 videos, a listing photo per product, 150+ captions and a 4-week posting plan
+- **Ad kit:** `ads/index.html` → https://kevicollection.dpdns.org/ads/ — 75 image ads, 5 videos, a listing photo per product, 150+ captions and a 4-week posting plan
 
 ---
 
@@ -70,7 +70,7 @@ You can edit it right on GitHub: open the file → pencil icon ✏️ → change
 
 **Sets** ("Shop the look"): edit `KEVI_SETS` at the bottom of the file — list three product ids; the set price is the total of the items.
 
-Earrings and bracelets use real photos of your stock. The necklaces are still illustrations — replace them with real photos as soon as you have them.
+Earrings, bracelets and the pink clover necklace use real photos of your stock. The other necklaces are still illustrations — replace them with real photos as soon as you have them.
 
 **Photo tips:** one product per photo, out of the plastic bag, in daylight, on a plain background. Square photos look best. A product can also show extra views: add `gallery: ["assets/img/products/full/your-photo.jpg"]`.
 
@@ -87,9 +87,9 @@ Open the **Ad Kit** (`ads/index.html`) to preview, download and copy everything:
 
 | Folder | What | Use on |
 |---|---|---|
-| `ads/images/square/` | 22 ads, 1080×1080 | Instagram/Facebook feed, WhatsApp Status, groups |
-| `ads/images/story/` | 22 ads, 1080×1920 | TikTok photo posts, Stories, Reels covers, WhatsApp Status |
-| `ads/images/landscape/` | 22 ads, 1200×628 | Facebook feed & link ads |
+| `ads/images/square/` | 25 ads, 1080×1080 | Instagram/Facebook feed, WhatsApp Status, groups |
+| `ads/images/story/` | 25 ads, 1080×1920 | TikTok photo posts, Stories, Reels covers, WhatsApp Status |
+| `ads/images/landscape/` | 25 ads, 1200×628 | Facebook feed & link ads |
 | `ads/images/listings/` | 1 photo per product | Jiji.co.ke, Facebook Marketplace |
 | `ads/videos/` | 5 vertical videos (MP4) | TikTok, Reels, Shorts, WhatsApp Status |
 | `ads/AD-COPY.md` | All captions, paid-ad texts, listing texts, posting plan | Copy & paste |

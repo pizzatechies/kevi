@@ -152,13 +152,13 @@
     "price-reveal": () => buildReveal({
       hook: "Guess the price <em>👀</em>", hookSub: "Earrings, necklaces & bracelets", guess: "How much?",
       answer: (m) => `Only <span style="color:#F1D58E">${m}</span>`,
-      items: [["KV-E05", "Crystal Huggie Earrings"], ["KV-N01", "Heart Pendant Necklace"], ["KV-B02", "Red Clover Bracelet"]],
+      items: [["KV-E01", "Crystal Solitaire Huggies"], ["KV-N05", "Pink Clover Necklace"], ["KV-B02", "Red Clover Bracelet"]],
       outro: { line: "Order on WhatsApp", head: "Look expensive.<br>Pay from KSh 200.", search: "Search “Ke Vi Collection” on" },
     }),
     "price-reveal-swahili": () => buildReveal({
       hook: "Bei ni ngapi? <em>👀</em>", hookSub: "Hereni, mikufu na bangili", guess: "Kisia bei…",
       answer: (m) => `<span style="color:#F1D58E">${m}</span> tu!`,
-      items: [["KV-E04", "Hereni za moyo"], ["KV-N03", "Mkufu wa lulu"], ["KV-B01", "Bangili ya maua"]],
+      items: [["KV-E04", "Hereni za moyo"], ["KV-N05", "Mkufu wa maua"], ["KV-B03", "Bangili ya maua ya bluu"]],
       outro: { line: "Agiza kupitia WhatsApp", head: "Pendeza bila<br>kuumiza mfuko.", search: "Tutafute “Ke Vi Collection” kwa" },
     }),
     "full-look-700": buildFullLook,
@@ -195,7 +195,7 @@
 
   function buildFullLook() {
     stage.classList.add("cream");
-    const ids = ["KV-E04", "KV-N01", "KV-B02"], ps = ids.map((id) => P.get(id));
+    const ids = ["KV-E04", "KV-N05", "KV-B02"], ps = ids.map((id) => P.get(id));
     const total = 12500;
     sparkles(total);
     const s0 = scene(0, 2000);
@@ -221,7 +221,7 @@
       cnt.textContent = money(Math.round(v / 10) * 10);
     });
     const tag = el(`<span class="tag">Full look · ${money(run)}</span>`, s1); pop(tag, 6400, 600);
-    rise(el(`<p class="small">Matching red set, ready to wear.</p>`, s1), 6800, 500, 30);
+    rise(el(`<p class="small">Red &amp; pink clover set, ready to wear.</p>`, s1), 6800, 500, 30);
     ctaScene(8800, total, { line: "Order the set on WhatsApp", head: `The full look<br>for ${money(run)}` });
     return total;
   }

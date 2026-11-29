@@ -20,22 +20,38 @@ FULL = OUT / "full"
 
 # id: (source photo, square crop box)
 PRODUCTS = {
-    # Earrings — NYH crystal huggie card
-    "kv-e03": ("earrings-card.jpg", (250, 740, 550, 1040)),
-    "kv-e04": ("earrings-card.jpg", (520, 710, 820, 1010)),
-    "kv-e05": ("earrings-card.jpg", (210, 1000, 510, 1300)),
+    # Earrings — NYH crystal huggie card A (SH4198A)
+    "kv-e01": ("earrings-card-a.jpg", (295, 450, 565, 720)),
+    "kv-e02": ("earrings-card-a.jpg", (523, 433, 773, 683)),
+    "kv-e03": ("earrings-card-a.jpg", (285, 675, 535, 925)),
+    "kv-e04": ("earrings-card-a.jpg", (528, 678, 768, 918)),
+    "kv-e05": ("earrings-card-a.jpg", (258, 935, 498, 1175)),
+    # Earrings — NYH huggie card B (SH4812C)
+    "kv-e06": ("earrings-card-b.jpg", (278, 405, 538, 665)),
+    "kv-e07": ("earrings-card-b.jpg", (528, 435, 758, 665)),
+    "kv-e08": ("earrings-card-b.jpg", (260, 720, 490, 950)),
+    "kv-e09": ("earrings-card-b.jpg", (533, 725, 763, 955)),
+    "kv-e10": ("earrings-card-b.jpg", (245, 985, 495, 1235)),
+    "kv-e11": ("earrings-card-b.jpg", (525, 985, 755, 1215)),
+    # Necklaces — four-leaf clover, stainless steel
+    "kv-n05": ("necklace-pink-clover.jpg", (230, 560, 930, 1260)),
     # Bracelets — four-leaf clover, stainless steel
     "kv-b01": ("bracelet-black-gold.jpg", (255, 455, 775, 975)),
     "kv-b02": ("bracelet-red.jpg", (380, 400, 900, 920)),
-    "kv-b04": ("bracelets-group.jpg", (280, 660, 740, 1120)),
+    "kv-b03": ("bracelet-navy.jpg", (300, 520, 820, 1040)),
+    "kv-b04": ("bracelet-white-pearl.jpg", (315, 560, 835, 1080)),
     "kv-b05": ("bracelet-silver-sunburst.jpg", (255, 470, 775, 990)),
 }
 
 # extra "full view" images: output name -> (source photo, optional crop box)
 FULL_VIEWS = {
-    "earrings-card": ("earrings-card.jpg", (150, 380, 1010, 1380)),
+    "earrings-card-a": ("earrings-card-a.jpg", (110, 180, 1010, 1300)),
+    "earrings-card-b": ("earrings-card-b.jpg", (100, 220, 1000, 1340)),
+    "necklace-pink-clover": ("necklace-pink-clover.jpg", None),
     "bracelet-black-gold": ("bracelet-black-gold.jpg", None),
     "bracelet-red": ("bracelet-red.jpg", None),
+    "bracelet-navy": ("bracelet-navy.jpg", None),
+    "bracelet-white-pearl": ("bracelet-white-pearl.jpg", None),
     "bracelet-silver-sunburst": ("bracelet-silver-sunburst.jpg", None),
     "bracelets-group": ("bracelets-group.jpg", None),
 }
