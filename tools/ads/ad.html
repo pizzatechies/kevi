@@ -45,9 +45,8 @@
   /* ---------- brand ---------- */
   .brand { display: flex; align-items: center; justify-content: space-between; gap: 20px; position: relative; z-index: 2; }
   .logo { display: flex; align-items: center; gap: calc(var(--eb) * .7); }
-  .mark { width: calc(var(--eb) * 2.4); height: calc(var(--eb) * 2.4); border-radius: calc(var(--eb) * .7); display: grid; place-items: center;
-    background: linear-gradient(145deg, #4A2B40, var(--mark-bg)); box-shadow: inset 0 0 0 2px rgba(241,213,142,.5); }
-  .mark svg { width: 55%; height: 55%; }
+  .badge { width: var(--logo); height: var(--logo); display: block; flex: none; }
+  .fmt-square { --logo: 144px; } .fmt-story { --logo: 200px; } .fmt-landscape { --logo: 104px; }
   .logo-text { display: flex; flex-direction: column; line-height: 1; }
   .logo-name { font-family: "Playfair Display", serif; font-weight: 800; font-size: calc(var(--eb) * 1.7); }
   .logo-sub { font-size: calc(var(--eb) * .62); letter-spacing: .4em; text-transform: uppercase; color: var(--accent); font-weight: 700; margin-top: .35em; }
@@ -186,8 +185,8 @@
   .listing .l-photo { position: absolute; left: 110px; top: 44px; width: 860px; height: 860px; border-radius: 48px; overflow: hidden; background: #fff;
     box-shadow: 0 40px 80px -40px rgba(42,26,36,.55), 0 0 0 14px #fff; }
   .listing .l-photo img { width: 100%; height: 100%; object-fit: cover; display: block; }
-  .listing .l-brand { position: absolute; left: 44px; top: 70px; display: flex; align-items: center; gap: 14px; background: #2A1A24; border-radius: 999px; padding: 10px 26px 10px 10px; color: #fff; box-shadow: 0 16px 30px -14px rgba(0,0,0,.6); }
-  .listing .l-brand .mark { width: 56px; height: 56px; border-radius: 50%; }
+  .listing .l-brand { position: absolute; left: 34px; top: 34px; width: 168px; height: 168px; border-radius: 50%; background: #2F1A29; display: grid; place-items: center; box-shadow: 0 16px 30px -14px rgba(0,0,0,.6), 0 0 0 5px #fff; }
+  .listing .l-brand img { width: 88%; height: 88%; display: block; }
   .listing .l-brand b { font-family: "Playfair Display", serif; font-size: 30px; font-weight: 800; display: block; line-height: 1; }
   .listing .l-brand small { display: block; font-size: 12px; letter-spacing: .34em; font-weight: 700; color: #F1D58E; text-transform: uppercase; margin-top: 4px; }
   .listing .l-info { position: absolute; left: 60px; right: 300px; bottom: 34px; }
@@ -220,7 +219,8 @@
     jiji: '<svg viewBox="0 0 24 24"><path d="M2 3.5V12l10.5 10.5 9-9L11 3H2.5Zm5.5 2.2a1.8 1.8 0 1 1 0 3.6 1.8 1.8 0 0 1 0-3.6Z"/></svg>',
     facebook: '<svg viewBox="0 0 24 24"><path d="M9.101 23.691v-7.98H6.627v-3.667h2.474v-1.58c0-4.085 1.848-5.978 5.858-5.978.401 0 .955.042 1.468.103a8.68 8.68 0 0 1 1.141.195v3.325a8.623 8.623 0 0 0-.653-.036 26.805 26.805 0 0 0-.733-.009c-.707 0-1.259.096-1.675.309a1.686 1.686 0 0 0-.679.622c-.258.42-.374.995-.374 1.752v1.297h3.919l-.386 2.103-.287 1.564h-3.246v8.245C19.396 23.238 24 18.179 24 12.044c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.628 3.874 10.35 9.101 11.647Z"/></svg>',
   };
-  const mark = `<span class="mark">${GOLD_SPARK}</span>`;
+  const DARK_THEMES = ["plum", "noir", "festive"];
+  const badge = (light) => `<img class="badge" src="../../assets/img/brand/logo-${light ? "white" : "dark"}.png" alt="Ke Vi Collection">`;
   const frame = (p, extra = "") => `<div class="frame"${extra}><img src="../../${p.image}" alt=""></div>`;
   const sticker = (price, cls = "") => `<div class="sticker ${cls}"><small>KSh</small><b>${Number(price).toLocaleString("en-KE")}</b></div>`;
 
@@ -280,14 +280,14 @@
     const p = P.get(listing);
     const cat = CATS.find((c) => c.id === p.category) || {};
     root.innerHTML = `<div class="listing"><div class="l-photo"><img src="../../${p.image}" alt=""></div>
-      <div class="l-brand">${mark}<div><b>Ke Vi</b><small>Collection</small></div></div>
+      <div class="l-brand"><img src="../../assets/img/brand/logo-white.png" alt="Ke Vi Collection"></div>
       <div class="l-info"><div class="l-name"><b>${p.name}</b><span>${cat.name || ""} · Code ${p.id}</span></div></div>
       <div class="l-price"><small>KSh</small><b>${Number(p.price).toLocaleString("en-KE")}</b></div></div>`;
   } else {
     const c = window.KEVI_AD_CONCEPTS.find((x) => x.id === q.get("c")) || window.KEVI_AD_CONCEPTS[0];
     root.innerHTML = `<div class="ad fmt-${fmt} theme-${c.theme}">
       ${sparkles(fmt === "story" ? 6 : 4)}
-      <div class="brand"><div class="logo">${mark}<div class="logo-text"><span class="logo-name">Ke Vi</span><span class="logo-sub">Collection</span></div></div>
+      <div class="brand">${badge(DARK_THEMES.includes(c.theme))}
         ${fmt !== "landscape" ? `<span class="brand-tag">Jewellery from KSh 200</span>` : ""}</div>
       <div class="copy">${c.eyebrow ? `<p class="eyebrow">${c.eyebrow}</p>` : ""}<h1 class="headline">${c.headline}</h1>${c.sub ? `<p class="sub">${c.sub}</p>` : ""}</div>
       <div class="visual">${visual(c.visual)}</div>

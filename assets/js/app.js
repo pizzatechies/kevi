@@ -403,6 +403,8 @@
           name: C.brand,
           description: C.tagline,
           url: base,
+          logo: abs("assets/img/brand/logo-dark.png"),
+          image: abs("assets/img/brand/profile-picture.png"),
           telephone: `+${C.whatsapp}`,
           priceRange: `${money(Math.min(...PRODUCTS.map((p) => p.price)))}–${money(Math.max(...PRODUCTS.map((p) => p.price)))}`,
           currenciesAccepted: "KES",

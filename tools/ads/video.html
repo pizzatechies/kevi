@@ -16,8 +16,7 @@
   .spark { position: absolute; width: var(--s); height: var(--s); color: #E2B654; opacity: .7; }
   .spark svg { width: 100%; height: 100%; fill: currentColor; }
   .logo { display: flex; align-items: center; gap: 22px; }
-  .mark { width: 96px; height: 96px; border-radius: 28px; display: grid; place-items: center; background: linear-gradient(145deg, #4A2B40, #2F1A29); box-shadow: inset 0 0 0 3px rgba(241,213,142,.55); }
-  .mark svg { width: 56%; height: 56%; }
+  .badge { display: block; }
   .logo-text { display: flex; flex-direction: column; line-height: 1; text-align: left; }
   .logo-name { font-family: "Playfair Display", serif; font-weight: 800; font-size: 72px; }
   .logo-sub { font-size: 22px; letter-spacing: .42em; text-transform: uppercase; color: #E2B654; font-weight: 700; margin-top: 8px; }
@@ -132,7 +131,7 @@
       anim(n, [{ transform: "translateY(0) rotate(0) scale(1)", opacity: .25 }, { transform: `translateY(${i % 2 ? -60 : 60}px) rotate(90deg) scale(1.3)`, opacity: .8 }, { transform: "translateY(0) rotate(180deg) scale(1)", opacity: .25 }], 0, total, "linear");
     });
   }
-  const logo = (size = 1) => `<div class="logo" style="transform:scale(${size})"><span class="mark">${GOLD}</span><div class="logo-text"><span class="logo-name">Ke Vi</span><span class="logo-sub">Collection</span></div></div>`;
+  const logo = (size = 1) => `<img class="badge" src="../../assets/img/brand/logo-${stage.classList.contains("cream") ? "dark" : "white"}.png" alt="Ke Vi Collection" style="width:${Math.round(250 * size)}px;height:${Math.round(250 * size)}px">`;
   const waPill = (label) => `<div class="pill"><span class="wa">${ICON.whatsapp}</span><span><small>${label}</small><b>${C.whatsappDisplay}</b></span></div>`;
   const chips = () => `<div class="chips">${C.socials.map((s) => `<span class="chip c-${s.id}">${ICON[s.id]}</span>`).join("")}</div>`;
 

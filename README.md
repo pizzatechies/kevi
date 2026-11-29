@@ -101,6 +101,7 @@ Videos are silent so you can add a trending sound inside TikTok/Instagram.
 After changing products or prices you can re-create the ads. Needs Node.js 18+, Playwright with Chromium, and ffmpeg.
 
 ```bash
+python3 tools/make-brand-assets.py    # logo files, profile picture and icons from tools/brand/logo-original.png
 python3 tools/make-product-photos.py  # crop originals in tools/photos/ into product images
 node tools/render-ads.cjs          # image ads + listing photos  -> ads/images/
 node tools/render-videos.cjs       # video ads                    -> ads/videos/
@@ -119,7 +120,8 @@ assets/js/config.js     WhatsApp number, social links   <- edit
 assets/js/products.js   products, categories, sets       <- edit
 assets/js/app.js        shop logic (bag, filters, WhatsApp messages)
 assets/css/style.css    design
-assets/img/             logo, icons, product images
+assets/img/brand/       logo (dark & white), profile picture
+assets/img/             icons, product images
 ads/                    ad kit page, images, videos, copy
 tools/                  scripts that generate the ads
 tools/photos/           original product photos
