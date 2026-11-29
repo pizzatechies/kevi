@@ -94,7 +94,7 @@ Open the **Ad Kit** (`ads/index.html`) to preview, download and copy everything:
 | `ads/videos/` | 14 vertical videos (MP4) | TikTok, Reels, Shorts, WhatsApp Status |
 | `ads/AD-COPY.md` | All captions, paid-ad texts, listing texts, posting plan | Copy & paste |
 
-Videos are silent so you can add a trending sound inside TikTok/Instagram.
+Videos come with original Ke Vi background music (composed in code, owned by you — no copyright claims). You can still swap in a trending sound inside TikTok/Instagram.
 
 ### Regenerating the ads (optional, for developers)
 
@@ -104,7 +104,8 @@ After changing products or prices you can re-create the ads. Needs Node.js 18+, 
 python3 tools/make-brand-assets.py    # logo files, profile picture and icons from tools/brand/logo-original.png
 python3 tools/make-product-photos.py  # crop originals in tools/photos/ into product images
 node tools/render-ads.cjs          # image ads + listing photos  -> ads/images/
-node tools/render-videos.cjs       # video ads                    -> ads/videos/
+python3 tools/make-music.py        # original background music     -> tools/music/ (needs numpy + scipy)
+node tools/render-videos.cjs       # video ads + music            -> ads/videos/
 node tools/build-ad-copy.cjs       # ads/AD-COPY.md
 ```
 

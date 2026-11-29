@@ -66,6 +66,8 @@ function serve() {
     }
     ff.stdin.end();
     await done;
+    // put the original Ke Vi music on it (tools/add-music.py; skipped if the music files are missing)
+    require("child_process").spawnSync("python3", [path.join(ROOT, "tools", "add-music.py"), v.id], { stdio: "inherit" });
     v.seconds = Math.round(duration / 100) / 10;
     console.log(`${v.id}: ${frames} frames, ${v.seconds}s -> ${path.relative(ROOT, file)}`);
     await page.close();

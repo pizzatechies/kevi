@@ -228,7 +228,7 @@ WhatsApp 0728 170 694
 <a id="video-captions"></a>
 ## Captions for the video ads
 
-> Post the matching MP4 from the Video ads section with its caption. Add a trending sound inside TikTok/Instagram before posting — the videos are silent on purpose.
+> Post the matching MP4 from the Video ads section with its caption. Each video already has original Ke Vi music. Optionally swap it for a trending sound inside TikTok/Instagram.
 
 **price-reveal.mp4**
 

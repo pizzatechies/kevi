@@ -63,7 +63,7 @@ window.KEVI_AD_COPY = {
     {
       id: "video-captions",
       title: "Captions for the video ads",
-      tip: "Post the matching MP4 from the Video ads section with its caption. Add a trending sound inside TikTok/Instagram before posting — the videos are silent on purpose.",
+      tip: "Post the matching MP4 from the Video ads section with its caption. Each video already has original Ke Vi music. Optionally swap it for a trending sound inside TikTok/Instagram.",
       items: [
         { title: "price-reveal.mp4", text: "Guess the price 👀 Drop your guess in the comments before the reveal!\nEvery piece here is KSh 300 or less ✨\nOrder on WhatsApp 0728 170 694\n#guesstheprice #kevicollection #jewellerykenya #nairobitiktok #fyp" },
         { title: "price-reveal-swahili.mp4", text: "Bei ni ngapi? 👀 Kisia kwanza kwa comments!\nHereni, mikufu na bangili — bei poa sana ✨\nAgiza kupitia WhatsApp 0728 170 694\n#beipoa #kevicollection #kenyantiktok #fyp" },
